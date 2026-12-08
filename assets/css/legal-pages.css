@@ -1,0 +1,314 @@
+/**
+ * Smartcare Legal Pages Unified Styles (.svl)
+ * Shared across Delivery & Installation Policy, Privacy Policy, Terms & Conditions, and Refund & Returns.
+ * 100% 1:1 Parity with html/privacy-policy.html, html/delivery-policy.html, html/terms-conditions.html, html/refund-returns.html
+ *
+ * @package Smartcare
+ */
+
+.svl,
+.svl * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.svl {
+  --blk: #0a0a0a;
+  --ink: #1c1c1c;
+  --grey: #5f6368;
+  --ash: #9aa0a6;
+  --line: #e6e6e6;
+  --mist: #f5f5f6;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  color: var(--ink);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  background: #fff;
+  overflow-x: hidden;
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+
+.svl a {
+  color: #0a0a0a;
+  text-decoration: underline;
+}
+
+.svl .wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+.svl h1,
+.svl h2,
+.svl h3 {
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-weight: 800;
+}
+
+.svl .eyebrow {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #9aa0a6;
+  margin-bottom: 12px;
+}
+
+.svl .btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: transform 0.15s, background 0.2s, color 0.2s;
+  text-decoration: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.svl .btn-dark {
+  background: var(--blk);
+  color: #fff !important;
+}
+
+.svl .btn-dark:hover {
+  transform: translateY(-2px);
+}
+
+.svl .btn-outline {
+  background: transparent;
+  color: var(--blk) !important;
+  border-color: var(--ink);
+}
+
+.svl .btn-outline:hover {
+  background: var(--blk);
+  color: #fff !important;
+}
+
+.svl .btn-glass {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, 0.65);
+}
+
+.svl .btn-glass:hover {
+  background: #fff;
+  color: var(--blk) !important;
+}
+
+@keyframes svl-aura-slide {
+  to {
+    background-position: 300% 0;
+  }
+}
+
+.svl .btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(135deg, #38bdf8 0%, #a855f7 50%, #ec4899 100%);
+  background-size: 300% 100%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: svl-aura-slide 5s linear infinite;
+  pointer-events: none;
+}
+
+/* hero */
+.svl-hero {
+  position: relative;
+  background: radial-gradient(120% 120% at 50% 0, #16161a 0, #0a0a0a 65%);
+  color: #fff;
+  padding: 108px 0 56px;
+  overflow: hidden;
+}
+
+.svl-hero .wrap {
+  position: relative;
+  z-index: 2;
+}
+
+.svl-hero h1 {
+  font-size: clamp(28px, 4.6vw, 46px);
+  color: #fff;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
+}
+
+.svl-hero .updated {
+  color: #b7b7b7;
+  font-size: 13.5px;
+  margin-top: 12px;
+}
+
+.svl-hero .acc {
+  height: 4px;
+  width: 80px;
+  border-radius: 999px;
+  margin-top: 18px;
+  background: linear-gradient(135deg, #38bdf8 0%, #a855f7 50%, #ec4899 100%);
+  background-size: 300% 100%;
+  animation: svl-aura-slide 6s linear infinite;
+}
+
+.svl-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.45;
+  pointer-events: none;
+  width: 340px;
+  height: 340px;
+  background: radial-gradient(circle, #2a2a30, transparent 70%);
+}
+
+/* doc */
+.svl-doc {
+  padding: 60px 0 30px;
+}
+
+.svl-doc .wrap {
+  max-width: 880px;
+}
+
+.svl-note {
+  background: #fff7e6;
+  border: 1px solid #f0d98a;
+  border-radius: 12px;
+  padding: 16px 18px;
+  font-size: 13.5px;
+  color: #6b5a1e;
+  margin-bottom: 30px;
+}
+
+.svl-toc {
+  background: var(--mist);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-bottom: 34px;
+}
+
+.svl-toc b {
+  display: block;
+  font-size: 12.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 10px;
+}
+
+.svl-toc ol {
+  margin: 0;
+  padding-left: 18px;
+  columns: 2;
+  column-gap: 28px;
+}
+
+.svl-toc li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.svl-toc a {
+  color: #0a0a0a;
+  text-decoration: none;
+}
+
+.svl-toc a:hover {
+  text-decoration: underline;
+}
+
+.svl-sec {
+  margin-bottom: 30px;
+  scroll-margin-top: 90px;
+}
+
+.svl-sec h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.svl-sec h2 .num {
+  color: var(--ash);
+  margin-right: 8px;
+}
+
+.svl-sec p {
+  color: #333;
+  font-size: 15.5px;
+  margin-bottom: 12px;
+}
+
+.svl-sec ul {
+  margin: 0 0 12px 0;
+  padding-left: 22px;
+}
+
+.svl-sec li {
+  color: #333;
+  font-size: 15.5px;
+  margin-bottom: 7px;
+}
+
+/* contact */
+.svl-contact {
+  background: var(--mist);
+  border-top: 1px solid var(--line);
+  padding: 46px 0;
+}
+
+.svl-contact .card {
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.svl-contact h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.svl-contact p {
+  color: var(--grey);
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.svl-contact .row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 620px) {
+  .svl-toc ol {
+    columns: 1;
+  }
+  .svl-hero {
+    padding: 92px 0 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .svl .btn::before,
+  .svl-hero .acc {
+    animation: none;
+  }
+}

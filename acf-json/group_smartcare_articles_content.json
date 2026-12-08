@@ -1,0 +1,189 @@
+{
+    "key": "group_smartcare_articles_content",
+    "title": "Articles Page Content",
+    "fields": [
+        {
+            "key": "field_tab_art_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_art_hero_eyebrow",
+            "label": "Eyebrow",
+            "name": "article_hero_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Articles"
+        },
+        {
+            "key": "field_art_hero_heading",
+            "label": "Heading (H1)",
+            "name": "article_hero_heading",
+            "type": "text",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;tips &amp; guides&lt;/span&gt;"
+        },
+        {
+            "key": "field_art_hero_lead",
+            "label": "Lead Paragraph",
+            "name": "article_hero_lead",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_tab_art_grid",
+            "label": "2. Grid Settings",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_art_posts_per_page",
+            "label": "Posts Per Page",
+            "name": "article_posts_per_page",
+            "type": "number",
+            "instructions": "Number of articles displayed per page (default: 12)",
+            "default_value": 12,
+            "min": 1,
+            "max": 60,
+            "step": 1
+        },
+        {
+            "key": "field_art_category_filter",
+            "label": "Category Filter",
+            "name": "article_category_filter",
+            "type": "taxonomy",
+            "taxonomy": "category",
+            "field_type": "checkbox",
+            "allow_null": 1,
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "id",
+            "multiple": 1,
+            "instructions": "Leave blank to display articles from all categories."
+        },
+        {
+            "key": "field_art_order_by",
+            "label": "Order By",
+            "name": "article_order_by",
+            "type": "select",
+            "choices": {
+                "date": "Date Published",
+                "title": "Title (A-Z)",
+                "menu_order": "Menu Order",
+                "rand": "Random"
+            },
+            "default_value": "date"
+        },
+        {
+            "key": "field_art_order_direction",
+            "label": "Order Direction",
+            "name": "article_order_direction",
+            "type": "select",
+            "choices": {
+                "DESC": "Descending (Newest first)",
+                "ASC": "Ascending (Oldest first)"
+            },
+            "default_value": "DESC"
+        },
+        {
+            "key": "field_tab_art_news",
+            "label": "3. Newsletter Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_art_news_heading",
+            "label": "Newsletter Heading",
+            "name": "article_news_heading",
+            "type": "text",
+            "instructions": "E.g. Get smart-laundry tips by email"
+        },
+        {
+            "key": "field_art_news_lead",
+            "label": "Newsletter Lead",
+            "name": "article_news_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_art_news_shortcode",
+            "label": "Newsletter Form Shortcode",
+            "name": "article_news_shortcode",
+            "type": "text",
+            "instructions": "Paste form shortcode (e.g. [fluentform id=\"1\"] or [contact-form-7 ...])"
+        },
+        {
+            "key": "field_art_news_note",
+            "label": "Footer Note / Subtext",
+            "name": "article_news_note",
+            "type": "text",
+            "instructions": "E.g. Tip: connect this form to MailPoet or Fluent Forms for real sign-ups."
+        },
+        {
+            "key": "field_tab_art_schema",
+            "label": "4. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_art_custom_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_article_schema",
+            "type": "textarea",
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; or tracking scripts here. Yoast SEO automatically handles standard meta tags and BreadcrumbList.",
+            "rows": 6
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-articles.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-articles.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "articles"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "article"
+            }
+        ],
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "posts_page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1793360214
+}

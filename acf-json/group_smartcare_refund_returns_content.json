@@ -1,0 +1,210 @@
+{
+    "key": "group_smartcare_refund_returns_content",
+    "title": "Refund & Returns Policy Content",
+    "fields": [
+        {
+            "key": "field_tab_rr_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_rr_eyebrow",
+            "label": "Eyebrow",
+            "name": "rr_eyebrow",
+            "type": "text",
+            "default_value": "Legal",
+            "instructions": "E.g. Legal"
+        },
+        {
+            "key": "field_rr_heading",
+            "label": "Heading (H1)",
+            "name": "rr_heading",
+            "type": "text",
+            "default_value": "Refund and Returns",
+            "instructions": "E.g. Refund and Returns"
+        },
+        {
+            "key": "field_rr_updated",
+            "label": "Last Updated Subtitle",
+            "name": "rr_updated",
+            "type": "text",
+            "default_value": "Last updated: 26 June 2026 &middot; 178 Smartcare Pte Ltd",
+            "instructions": "E.g. Last updated: 26 June 2026 &middot; 178 Smartcare Pte Ltd"
+        },
+        {
+            "key": "field_tab_rr_content",
+            "label": "2. Policy Content & Sections",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_rr_callout_note",
+            "label": "Callout Note Box (Optional)",
+            "name": "rr_callout_note",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "<strong>Please note:</strong> this page is a starting template for 178 Smartcare. Review and customise it with a qualified legal professional to ensure it fits your business and complies with Singapore law before publishing.",
+            "instructions": "Callout notification banner. HTML allowed."
+        },
+        {
+            "key": "field_rr_lead",
+            "label": "Lead Intro Paragraph",
+            "name": "rr_lead",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "This policy explains when you can return, exchange or get a refund for a Smartvard automated laundry system, and how to request one.",
+            "instructions": "Introductory paragraph before the table of contents."
+        },
+        {
+            "key": "field_rr_enable_toc",
+            "label": "Show Table of Contents",
+            "name": "rr_enable_toc",
+            "type": "true_false",
+            "instructions": "Automatically generates 'On this page' table of contents with anchor links to sections below.",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_rr_sections",
+            "label": "Policy Sections",
+            "name": "rr_sections",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Policy Section",
+            "instructions": "Each section is automatically numbered and linked to the Table of Contents.",
+            "sub_fields": [
+                {
+                    "key": "field_rrs_title",
+                    "label": "Section Title",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "E.g. Overview, Change-of-mind returns, How to request a return"
+                },
+                {
+                    "key": "field_rrs_content",
+                    "label": "Section Content",
+                    "name": "content",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0
+                }
+            ]
+        },
+        {
+            "key": "field_tab_rr_contact",
+            "label": "3. Questions & Contact Card",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_rr_contact_heading",
+            "label": "Card Heading (H2)",
+            "name": "rr_contact_heading",
+            "type": "text",
+            "default_value": "Questions about this policy?",
+            "instructions": "E.g. Questions about this policy?"
+        },
+        {
+            "key": "field_rr_contact_sub",
+            "label": "Card Subtitle / Description",
+            "name": "rr_contact_sub",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "Contact 178 Smartcare and we will be glad to help.",
+            "instructions": "E.g. Contact 178 Smartcare and we will be glad to help."
+        },
+        {
+            "key": "field_rr_contact_buttons",
+            "label": "Contact Action Buttons",
+            "name": "rr_contact_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Action Button",
+            "sub_fields": [
+                {
+                    "key": "field_rrcb_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_rrcb_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill",
+                        "glass": "Glass Pill"
+                    },
+                    "default_value": "dark"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_rr_seo",
+            "label": "4. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_custom_rr_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_rr_schema",
+            "type": "textarea",
+            "rows": 6,
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; overrides here if needed."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-refund-returns.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-refund-returns.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "refund-returns"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "refund_returns"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Smartcare Refund & Returns Policy Page Content",
+    "show_in_rest": 0,
+    "modified": 1793360214
+}

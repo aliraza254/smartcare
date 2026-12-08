@@ -1,0 +1,332 @@
+{
+    "key": "group_smartcare_measurement_content",
+    "title": "Free Measurement Page Content",
+    "fields": [
+        {
+            "key": "field_tab_meas_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_meas_hero_eyebrow",
+            "label": "Eyebrow",
+            "name": "meas_hero_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Free On-Site Measurement"
+        },
+        {
+            "key": "field_meas_hero_heading",
+            "label": "Heading (H1)",
+            "name": "meas_hero_heading",
+            "type": "text",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;measured free&lt;/span&gt;"
+        },
+        {
+            "key": "field_meas_hero_lead",
+            "label": "Lead Paragraph",
+            "name": "meas_hero_lead",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_meas_hero_buttons",
+            "label": "Hero Buttons",
+            "name": "meas_hero_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_meas_hbtn_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_meas_hbtn_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_meas_steps",
+            "label": "2. On-Site Steps",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_meas_steps_eyebrow",
+            "label": "Eyebrow",
+            "name": "meas_steps_eyebrow",
+            "type": "text",
+            "instructions": "E.g. On-site assessment"
+        },
+        {
+            "key": "field_meas_steps_heading",
+            "label": "Heading (H2)",
+            "name": "meas_steps_heading",
+            "type": "text",
+            "instructions": "E.g. What we check during a site visit"
+        },
+        {
+            "key": "field_meas_steps_lead",
+            "label": "Subtitle / Description",
+            "name": "meas_steps_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_meas_steps",
+            "label": "Assessment Steps",
+            "name": "meas_steps",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Step",
+            "sub_fields": [
+                {
+                    "key": "field_meas_s_num",
+                    "label": "Step Number",
+                    "name": "number",
+                    "type": "text",
+                    "instructions": "Leave blank for auto numbering (1, 2, 3...)"
+                },
+                {
+                    "key": "field_meas_s_title",
+                    "label": "Step Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_meas_s_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        },
+        {
+            "key": "field_tab_meas_virtual",
+            "label": "3. Virtual Assessment",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_meas_virt_eyebrow",
+            "label": "Eyebrow",
+            "name": "meas_virt_eyebrow",
+            "type": "text",
+            "instructions": "E.g. No time to visit?"
+        },
+        {
+            "key": "field_meas_virt_heading",
+            "label": "Heading (H2)",
+            "name": "meas_virt_heading",
+            "type": "text",
+            "instructions": "E.g. Virtual assessment over WhatsApp"
+        },
+        {
+            "key": "field_meas_virt_lead",
+            "label": "Subtitle / Description",
+            "name": "meas_virt_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_meas_virtual_cards",
+            "label": "Virtual Steps Cards",
+            "name": "meas_virtual_cards",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Virtual Step",
+            "sub_fields": [
+                {
+                    "key": "field_meas_vc_icon",
+                    "label": "Icon",
+                    "name": "icon_type",
+                    "type": "select",
+                    "choices": {
+                        "camera": "Camera (Capture)",
+                        "whatsapp": "WhatsApp (Send)",
+                        "evaluate": "Checklist / Evaluation",
+                        "recommend": "Lightbulb / Recommendation"
+                    },
+                    "default_value": "camera"
+                },
+                {
+                    "key": "field_meas_vc_title",
+                    "label": "Step Title",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "E.g. 1. Capture"
+                },
+                {
+                    "key": "field_meas_vc_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "text",
+                    "instructions": "E.g. Take clear photos and a short video of your space"
+                }
+            ]
+        },
+        {
+            "key": "field_meas_virt_btn",
+            "label": "WhatsApp CTA Button",
+            "name": "meas_virt_btn",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_tab_meas_map",
+            "label": "4. Showroom & Map",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_meas_map_eyebrow",
+            "label": "Eyebrow",
+            "name": "meas_map_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Visit us"
+        },
+        {
+            "key": "field_meas_map_heading",
+            "label": "Heading (H2)",
+            "name": "meas_map_heading",
+            "type": "text",
+            "instructions": "E.g. Prefer to come down?"
+        },
+        {
+            "key": "field_meas_map_lead",
+            "label": "Showroom Hours & Details",
+            "name": "meas_map_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_meas_map_embed",
+            "label": "Google Map Embed Iframe / URL",
+            "name": "meas_map_embed",
+            "type": "textarea",
+            "instructions": "Paste raw &lt;iframe ...&gt; or embed URL",
+            "rows": 3
+        },
+        {
+            "key": "field_tab_meas_cta",
+            "label": "5. Final CTA",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_meas_cta_heading",
+            "label": "Heading",
+            "name": "meas_cta_heading",
+            "type": "text",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;free measurement&lt;/span&gt;"
+        },
+        {
+            "key": "field_meas_cta_lead",
+            "label": "Description",
+            "name": "meas_cta_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_meas_cta_buttons",
+            "label": "CTA Buttons",
+            "name": "meas_cta_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_meas_cbtn_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_meas_cbtn_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_meas_schema",
+            "label": "6. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_meas_custom_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_meas_schema",
+            "type": "textarea",
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; or tracking scripts here. Yoast SEO automatically handles standard meta tags and BreadcrumbList.",
+            "rows": 6
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-free-measurement.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-free-measurement.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "free-on-site-measurement"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1793360214
+}

@@ -1,0 +1,196 @@
+{
+    "key": "group_smartcare_delivery_policy_content",
+    "title": "Delivery & Installation Policy Content",
+    "fields": [
+        {
+            "key": "field_tab_dp_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_dp_eyebrow",
+            "label": "Eyebrow",
+            "name": "dp_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Legal"
+        },
+        {
+            "key": "field_dp_heading",
+            "label": "Heading (H1)",
+            "name": "dp_heading",
+            "type": "text",
+            "instructions": "E.g. Delivery and Installation"
+        },
+        {
+            "key": "field_dp_updated",
+            "label": "Last Updated Subtitle",
+            "name": "dp_updated",
+            "type": "text",
+            "instructions": "E.g. Last updated: 26 June 2026 &middot; 178 Smartcare Pte Ltd"
+        },
+        {
+            "key": "field_tab_dp_content",
+            "label": "2. Policy Content & Sections",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_dp_callout_note",
+            "label": "Callout Note Box (Optional)",
+            "name": "dp_callout_note",
+            "type": "textarea",
+            "rows": 3,
+            "instructions": "E.g. &lt;strong&gt;Please note:&lt;/strong&gt; this page is a starting template... HTML allowed."
+        },
+        {
+            "key": "field_dp_lead",
+            "label": "Lead Intro Paragraph",
+            "name": "dp_lead",
+            "type": "textarea",
+            "rows": 3,
+            "instructions": "Intro paragraph before the table of contents."
+        },
+        {
+            "key": "field_dp_enable_toc",
+            "label": "Show Table of Contents",
+            "name": "dp_enable_toc",
+            "type": "true_false",
+            "instructions": "Automatically generates 'On this page' table of contents with anchor links to sections below.",
+            "default_value": 1,
+            "ui": 1
+        },
+        {
+            "key": "field_dp_sections",
+            "label": "Policy Sections",
+            "name": "dp_sections",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Policy Section",
+            "instructions": "Each section is automatically numbered and linked to the Table of Contents.",
+            "sub_fields": [
+                {
+                    "key": "field_dps_title",
+                    "label": "Section Title",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "E.g. Service coverage, Free on-site measurement"
+                },
+                {
+                    "key": "field_dps_content",
+                    "label": "Section Content",
+                    "name": "content",
+                    "type": "wysiwyg",
+                    "tabs": "all",
+                    "toolbar": "basic",
+                    "media_upload": 0
+                }
+            ]
+        },
+        {
+            "key": "field_tab_dp_contact",
+            "label": "3. Questions & Contact Card",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_dp_contact_heading",
+            "label": "Card Heading (H2)",
+            "name": "dp_contact_heading",
+            "type": "text",
+            "instructions": "E.g. Questions about this policy?"
+        },
+        {
+            "key": "field_dp_contact_sub",
+            "label": "Card Subtitle / Description",
+            "name": "dp_contact_sub",
+            "type": "textarea",
+            "rows": 2,
+            "instructions": "E.g. Contact 178 Smartcare and we will be glad to help."
+        },
+        {
+            "key": "field_dp_contact_buttons",
+            "label": "Contact Action Buttons",
+            "name": "dp_contact_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Action Button",
+            "sub_fields": [
+                {
+                    "key": "field_dpcb_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_dpcb_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill",
+                        "glass": "Glass Pill"
+                    },
+                    "default_value": "dark"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_dp_seo",
+            "label": "4. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_custom_dp_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_dp_schema",
+            "type": "textarea",
+            "rows": 6,
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; overrides here if needed."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-delivery-policy.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-delivery-policy.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "delivery-policy"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Smartcare Delivery & Installation Policy Page Content",
+    "show_in_rest": 0,
+    "modified": 1793360214
+}

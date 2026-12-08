@@ -1,0 +1,420 @@
+{
+    "key": "group_smartcare_contact_content",
+    "title": "Contact Us Page Content",
+    "fields": [
+        {
+            "key": "field_tab_ct_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_ct_hero_eyebrow",
+            "label": "Eyebrow",
+            "name": "ct_hero_eyebrow",
+            "type": "text",
+            "default_value": "Contact Us"
+        },
+        {
+            "key": "field_ct_hero_heading",
+            "label": "Heading (H1)",
+            "name": "ct_hero_heading",
+            "type": "text",
+            "default_value": "Get in touch with <span class=\"aura-text\">178 Smartcare</span>",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;178 Smartcare&lt;/span&gt;"
+        },
+        {
+            "key": "field_ct_hero_lead",
+            "label": "Lead Description",
+            "name": "ct_hero_lead",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "Questions about our Smartvard automated laundry systems, pricing or installation? Talk to a specialist, visit our Kaki Bukit showroom, or book a free on-site measurement anywhere in Singapore."
+        },
+        {
+            "key": "field_ct_hero_buttons",
+            "label": "Hero Action Buttons",
+            "name": "ct_hero_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_cthb_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_cthb_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_ct_methods",
+            "label": "2. Ways to Reach Us",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_ct_methods_eyebrow",
+            "label": "Methods Eyebrow",
+            "name": "ct_methods_eyebrow",
+            "type": "text",
+            "default_value": "Ways to reach us"
+        },
+        {
+            "key": "field_ct_methods_heading",
+            "label": "Methods Heading (H2)",
+            "name": "ct_methods_heading",
+            "type": "text",
+            "default_value": "Choose what works for you"
+        },
+        {
+            "key": "field_ct_methods_cards",
+            "label": "Contact Method Cards",
+            "name": "ct_methods_cards",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Contact Method",
+            "sub_fields": [
+                {
+                    "key": "field_ctmc_icon",
+                    "label": "Icon",
+                    "name": "icon_type",
+                    "type": "select",
+                    "choices": {
+                        "whatsapp": "WhatsApp Icon",
+                        "phone": "Phone Icon",
+                        "email": "Email Icon",
+                        "map": "Map Pin Icon"
+                    },
+                    "default_value": "whatsapp",
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 1,
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_ctmc_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "E.g. WhatsApp, Call us, Email, Visit showroom"
+                },
+                {
+                    "key": "field_ctmc_sub",
+                    "label": "Subtitle",
+                    "name": "sub",
+                    "type": "text",
+                    "instructions": "E.g. Fastest replies, daily or +65 8818 3211"
+                },
+                {
+                    "key": "field_ctmc_link",
+                    "label": "Action Button Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_ct_form",
+            "label": "3. Form & Showroom",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_ct_form_heading",
+            "label": "Form Heading (H2)",
+            "name": "ct_form_heading",
+            "type": "text",
+            "default_value": "Send us a message"
+        },
+        {
+            "key": "field_ct_form_sub",
+            "label": "Form Subtitle",
+            "name": "ct_form_sub",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "Fill in the form and our team will get back to you, usually the same day."
+        },
+        {
+            "key": "field_ct_form_shortcode",
+            "label": "Fluent Form Shortcode",
+            "name": "ct_form_shortcode",
+            "type": "text",
+            "instructions": "Paste your Fluent Forms shortcode here, e.g. [fluentform id=\"1\"]. If left blank, demo HTML form renders automatically."
+        },
+        {
+            "key": "field_ct_map_embed_url",
+            "label": "Showroom Map Embed URL",
+            "name": "ct_map_embed_url",
+            "type": "text",
+            "instructions": "Paste Google Maps iframe src URL. Leave empty to use default Kaki Bukit showroom map."
+        },
+        {
+            "key": "field_ct_side_title",
+            "label": "Showroom Info Card Title",
+            "name": "ct_side_title",
+            "type": "text",
+            "default_value": "Premier @ Kaki Bukit"
+        },
+        {
+            "key": "field_ct_side_items",
+            "label": "Showroom Info List",
+            "name": "ct_side_items",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Info Item",
+            "sub_fields": [
+                {
+                    "key": "field_ctsi_icon",
+                    "label": "Icon",
+                    "name": "icon_type",
+                    "type": "select",
+                    "choices": {
+                        "map": "Map Pin",
+                        "hours": "Clock / Opening Hours",
+                        "phone": "Phone / WhatsApp",
+                        "email": "Email"
+                    },
+                    "default_value": "map",
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 1,
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_ctsi_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "instructions": "E.g. Showroom, Opening hours, Call / WhatsApp, Email"
+                },
+                {
+                    "key": "field_ctsi_val",
+                    "label": "Value",
+                    "name": "value",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        },
+        {
+            "key": "field_tab_ct_areas",
+            "label": "4. Areas We Serve",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_ct_areas_eyebrow",
+            "label": "Areas Eyebrow",
+            "name": "ct_areas_eyebrow",
+            "type": "text",
+            "default_value": "Island-wide service"
+        },
+        {
+            "key": "field_ct_areas_heading",
+            "label": "Areas Heading (H2)",
+            "name": "ct_areas_heading",
+            "type": "text",
+            "default_value": "Serving homes across Singapore"
+        },
+        {
+            "key": "field_ct_areas_sub",
+            "label": "Areas Subtitle",
+            "name": "ct_areas_sub",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "Free delivery and professional installation, usually within 7 days, for HDB, BTO, condo and landed homes."
+        },
+        {
+            "key": "field_ct_areas_text",
+            "label": "Areas Regions Description (Local SEO)",
+            "name": "ct_areas_text",
+            "type": "textarea",
+            "rows": 4,
+            "default_value": "We install across all regions of Singapore including Tampines, Bedok, Pasir Ris, Punggol, Sengkang, Hougang, Ang Mo Kio, Bishan, Toa Payoh, Serangoon, Jurong, Clementi, Bukit Batok, Choa Chu Kang, Woodlands, Yishun, Sembawang, Queenstown, Bukit Merah and the Central region."
+        },
+        {
+            "key": "field_tab_ct_faq",
+            "label": "5. FAQs",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_ct_faq_eyebrow",
+            "label": "FAQ Eyebrow",
+            "name": "ct_faq_eyebrow",
+            "type": "text",
+            "default_value": "FAQs"
+        },
+        {
+            "key": "field_ct_faq_heading",
+            "label": "FAQ Heading (H2)",
+            "name": "ct_faq_heading",
+            "type": "text",
+            "default_value": "Contact & visit questions"
+        },
+        {
+            "key": "field_ct_faq_items",
+            "label": "FAQ Accordion Questions",
+            "name": "ct_faq_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Question",
+            "sub_fields": [
+                {
+                    "key": "field_ctfqi_q",
+                    "label": "Question",
+                    "name": "question",
+                    "type": "text"
+                },
+                {
+                    "key": "field_ctfqi_a",
+                    "label": "Answer",
+                    "name": "answer",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_tab_ct_cta",
+            "label": "6. Final CTA",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_ct_cta_heading",
+            "label": "CTA Heading (H2)",
+            "name": "ct_cta_heading",
+            "type": "text",
+            "default_value": "Ready to upgrade your <span class=\"aura-text\">laundry routine?</span>",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;laundry routine?&lt;/span&gt;"
+        },
+        {
+            "key": "field_ct_cta_sub",
+            "label": "CTA Subtitle",
+            "name": "ct_cta_sub",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "Chat with a specialist now, or book your free on-site measurement, island-wide, installed within 7 days."
+        },
+        {
+            "key": "field_ct_cta_buttons",
+            "label": "CTA Action Buttons",
+            "name": "ct_cta_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_ctcb_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_ctcb_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_ct_seo",
+            "label": "7. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_custom_ct_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_ct_schema",
+            "type": "textarea",
+            "rows": 6,
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; overrides here if needed."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-get-in-touch-with-us.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-get-in-touch-with-us.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "get-in-touch-with-us"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "contact"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "contact-us"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Smartcare Contact Us Page Content",
+    "show_in_rest": 0,
+    "modified": 1793625077
+}

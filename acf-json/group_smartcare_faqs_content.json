@@ -1,0 +1,216 @@
+{
+    "key": "group_smartcare_faqs_content",
+    "title": "FAQs Page Content",
+    "fields": [
+        {
+            "key": "field_tab_faq_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_faq_eyebrow",
+            "label": "Eyebrow",
+            "name": "faq_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Help Centre"
+        },
+        {
+            "key": "field_faq_heading",
+            "label": "Heading (H1)",
+            "name": "faq_heading",
+            "type": "text",
+            "instructions": "HTML like &lt;span class=\"aura-text\"&gt;questions&lt;/span&gt; is supported."
+        },
+        {
+            "key": "field_faq_lead",
+            "label": "Lead Paragraph",
+            "name": "faq_lead",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_faq_hero_buttons",
+            "label": "Hero CTA Buttons",
+            "name": "faq_hero_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_faq_hbtn_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_faq_hbtn_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_faq_content",
+            "label": "2. FAQ Accordion Content",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_faq_groups",
+            "label": "FAQ Categories / Groups",
+            "name": "faq_groups",
+            "type": "repeater",
+            "instructions": "Add category headers (e.g. Product, Drying, Installation, Other) with their respective question & answer items.",
+            "layout": "block",
+            "button_label": "Add FAQ Category",
+            "sub_fields": [
+                {
+                    "key": "field_faq_cat_name",
+                    "label": "Category Name",
+                    "name": "category_name",
+                    "type": "text",
+                    "instructions": "E.g. Product, Drying, Installation (Leave empty to omit category heading)"
+                },
+                {
+                    "key": "field_faq_items_nested",
+                    "label": "Questions & Answers",
+                    "name": "questions",
+                    "type": "repeater",
+                    "layout": "block",
+                    "button_label": "Add Question",
+                    "sub_fields": [
+                        {
+                            "key": "field_faqi_q",
+                            "label": "Question",
+                            "name": "question",
+                            "type": "text"
+                        },
+                        {
+                            "key": "field_faqi_a",
+                            "label": "Answer",
+                            "name": "answer",
+                            "type": "textarea",
+                            "rows": 4,
+                            "instructions": "HTML like &lt;b&gt;, &lt;strong&gt;, &lt;a&gt; allowed."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_tab_faq_cta",
+            "label": "3. Bottom CTA Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_faq_cta_heading",
+            "label": "CTA Heading (H2)",
+            "name": "faq_cta_heading",
+            "type": "text",
+            "instructions": "HTML like &lt;span class=\"aura-text\"&gt;question?&lt;/span&gt; supported."
+        },
+        {
+            "key": "field_faq_cta_sub",
+            "label": "CTA Subtitle",
+            "name": "faq_cta_sub",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_faq_cta_buttons",
+            "label": "CTA Buttons",
+            "name": "faq_cta_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add CTA Button",
+            "sub_fields": [
+                {
+                    "key": "field_faq_cbtn_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_faq_cbtn_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_faq_seo",
+            "label": "4. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_custom_faq_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_faq_schema",
+            "type": "textarea",
+            "rows": 6,
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; overrides here if needed."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-faqs.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-faqs.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "faqs"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Smartcare FAQs Page Content",
+    "show_in_rest": 0,
+    "modified": 1793360214
+}

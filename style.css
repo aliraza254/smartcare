@@ -1,0 +1,36 @@
+/*
+Theme Name: Smartcare
+Theme URI: https://178smartcare.sg
+Author: 178 Smartcare
+Author URI: https://178smartcare.sg
+Description: Custom high-performance theme for 178 Smartcare Singapore, built for Smartvard Automated Laundry Systems.
+Version: 1.0.1
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: smartcare
+*/
+
+/* Base reset to guarantee no white flash or horizontal scroll */
+html, body {
+  background-color: #000;
+  color: #f5f5f7;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wc-block-components-totals-coupon__input {
+  padding: 0 !important;
+}
+body .wc-block-components-totals-coupon__form {
+  flex-direction: column !important; 
+}
+body .wc-blocks-components-select .wc-blocks-components-select__container {
+  background-color: transparent !important;
+}

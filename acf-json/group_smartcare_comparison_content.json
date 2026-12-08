@@ -1,0 +1,569 @@
+{
+    "key": "group_smartcare_comparison_content",
+    "title": "Smartvard vs Other Brands Content",
+    "fields": [
+        {
+            "key": "field_tab_cmp_hero",
+            "label": "1. Hero Header",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_cmp_head_badge",
+            "label": "Badge",
+            "name": "cmp_head_badge",
+            "type": "text",
+            "default_value": "Original Design Engineering"
+        },
+        {
+            "key": "field_cmp_head_title",
+            "label": "Title (H1)",
+            "name": "cmp_head_title",
+            "type": "text",
+            "default_value": "Smartvard vs Other Brands"
+        },
+        {
+            "key": "field_cmp_head_intro",
+            "label": "Intro Paragraph",
+            "name": "cmp_head_intro",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "Discover why 178 Smartcare Original Design Engineering (ODM) outshines standard rebadged OEM laundry systems in Singapore homes."
+        },
+        {
+            "key": "field_tab_cmp_table",
+            "label": "2. Comparison Matrix Table",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_cmp_table_caption",
+            "label": "Table Caption",
+            "name": "cmp_table_caption",
+            "type": "text",
+            "default_value": "Automated Laundry System Comparison Matrix"
+        },
+        {
+            "key": "field_cmp_th_feature",
+            "label": "Column 1 Header",
+            "name": "cmp_th_feature",
+            "type": "text",
+            "default_value": "Feature / Specification"
+        },
+        {
+            "key": "field_cmp_th_traditional",
+            "label": "Column 2 Header",
+            "name": "cmp_th_traditional",
+            "type": "text",
+            "default_value": "Traditional Manual Racks"
+        },
+        {
+            "key": "field_cmp_th_oem",
+            "label": "Column 3 Header",
+            "name": "cmp_th_oem",
+            "type": "text",
+            "default_value": "Standard OEM Competitor Racks"
+        },
+        {
+            "key": "field_cmp_th_smartvard",
+            "label": "Column 4 Header (Highlighted)",
+            "name": "cmp_th_smartvard",
+            "type": "text",
+            "default_value": "Smartvard Automated System"
+        },
+        {
+            "key": "field_cmp_table_rows",
+            "label": "Matrix Table Rows",
+            "name": "cmp_table_rows",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Matrix Row",
+            "sub_fields": [
+                {
+                    "key": "field_cmptr_feat",
+                    "label": "Feature Name",
+                    "name": "feature",
+                    "type": "text",
+                    "instructions": "E.g. Operation Method, Drying Performance, Hygiene Technology"
+                },
+                {
+                    "key": "field_cmptr_trad",
+                    "label": "Traditional Manual Racks Value",
+                    "name": "traditional_val",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmptr_oem",
+                    "label": "OEM Competitor Racks Value",
+                    "name": "oem_val",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmptr_smartvard",
+                    "label": "Smartvard Value (Highlighted)",
+                    "name": "smartvard_val",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_cmp_cards",
+            "label": "3. Advantages Breakdown Cards",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_cmp_adv_cards",
+            "label": "Advantage Cards",
+            "name": "cmp_adv_cards",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Advantage Card",
+            "sub_fields": [
+                {
+                    "key": "field_cmpac_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "E.g. 1. Safe IonHalo & DustHalo vs. UV-C Lighting"
+                },
+                {
+                    "key": "field_cmpac_oem",
+                    "label": "The OEM Competitor Approach",
+                    "name": "competitor_text",
+                    "type": "textarea",
+                    "rows": 2
+                },
+                {
+                    "key": "field_cmpac_sv",
+                    "label": "The Smartvard Advantage",
+                    "name": "smartvard_text",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        },
+        {
+            "key": "field_tab_cmp_showcase",
+            "label": "4. Interactive Showcase",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_cmp_showcase_heading",
+            "label": "Showcase Heading",
+            "name": "cmp_showcase_heading",
+            "type": "text",
+            "default_value": "Core Engineering Highlights"
+        },
+        {
+            "key": "field_cmp_showcase_items",
+            "label": "Showcase Slides",
+            "name": "cmp_showcase_items",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Showcase Item",
+            "sub_fields": [
+                {
+                    "key": "field_cmpsi_id",
+                    "label": "Number ID",
+                    "name": "num_id",
+                    "type": "text",
+                    "instructions": "E.g. 01, 02, 03"
+                },
+                {
+                    "key": "field_cmpsi_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmpsi_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 2
+                },
+                {
+                    "key": "field_cmpsi_type",
+                    "label": "Media Type",
+                    "name": "media_type",
+                    "type": "select",
+                    "choices": {
+                        "video": "Video URL",
+                        "image": "Image URL"
+                    },
+                    "default_value": "video"
+                },
+                {
+                    "key": "field_cmpsi_src",
+                    "label": "Media Source URL (MP4 / Image)",
+                    "name": "src_url",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmpsi_post",
+                    "label": "Video Poster Image URL (Optional)",
+                    "name": "poster_url",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_cmp_splits",
+            "label": "5. Feature Spotlights (Split Rows)",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_cmp_split_rows",
+            "label": "Feature Split Rows",
+            "name": "cmp_split_rows",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Split Row",
+            "sub_fields": [
+                {
+                    "key": "field_cmpsr_badge",
+                    "label": "Badge",
+                    "name": "badge",
+                    "type": "text",
+                    "instructions": "E.g. Double scissors automated laundry rack"
+                },
+                {
+                    "key": "field_cmpsr_title",
+                    "label": "Heading",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmpsr_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 3
+                },
+                {
+                    "key": "field_cmpsr_type",
+                    "label": "Media Type",
+                    "name": "media_type",
+                    "type": "select",
+                    "choices": {
+                        "image": "Image",
+                        "video": "Video URL"
+                    },
+                    "default_value": "image"
+                },
+                {
+                    "key": "field_cmpsr_img",
+                    "label": "Image",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_cmpsr_vid",
+                    "label": "Video URL",
+                    "name": "video_url",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmpsr_flip",
+                    "label": "Flip Layout (Image on Right)",
+                    "name": "flip_layout",
+                    "type": "true_false",
+                    "ui": 1,
+                    "default_value": 0
+                }
+            ]
+        },
+        {
+            "key": "field_tab_cmp_premium_brands",
+            "label": "6. Flagship vs Other Premium Brands",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_cmp_pb_title",
+            "label": "Section Title",
+            "name": "cmp_pb_title",
+            "type": "text",
+            "instructions": "E.g. Smartvard vs Other Premium Brands"
+        },
+        {
+            "key": "field_cmp_pb_subtitle",
+            "label": "Section Subtitle",
+            "name": "cmp_pb_subtitle",
+            "type": "text",
+            "instructions": "E.g. How our flagship automated laundry systems stack up"
+        },
+        {
+            "key": "field_cmp_pb_th_feature",
+            "label": "Feature Column Header",
+            "name": "cmp_pb_th_feature",
+            "type": "text",
+            "instructions": "E.g. Feature"
+        },
+        {
+            "key": "field_cmp_pb_th_col1",
+            "label": "Column 1 Header",
+            "name": "cmp_pb_th_col1",
+            "type": "text",
+            "instructions": "E.g. Helios"
+        },
+        {
+            "key": "field_cmp_pb_th_col2",
+            "label": "Column 2 Header (Featured)",
+            "name": "cmp_pb_th_col2",
+            "type": "text",
+            "instructions": "E.g. HexaGale"
+        },
+        {
+            "key": "field_cmp_pb_th_col2_badge",
+            "label": "Column 2 Value Badge",
+            "name": "cmp_pb_th_col2_badge",
+            "type": "text",
+            "instructions": "E.g. Best Value"
+        },
+        {
+            "key": "field_cmp_pb_th_col3",
+            "label": "Column 3 Header",
+            "name": "cmp_pb_th_col3",
+            "type": "text",
+            "instructions": "E.g. Other Premium Brand"
+        },
+        {
+            "key": "field_cmp_pb_rows",
+            "label": "Comparison Rows",
+            "name": "cmp_pb_rows",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Comparison Row",
+            "sub_fields": [
+                {
+                    "key": "field_cmp_pbr_feature",
+                    "label": "Feature Label",
+                    "name": "feature",
+                    "type": "text",
+                    "instructions": "E.g. Price on Website, No. of Heater (60\u00b0C), Scissor X"
+                },
+                {
+                    "key": "field_cmp_pbr_col1_val",
+                    "label": "Col 1 Value (Helios)",
+                    "name": "col1_val",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmp_pbr_col1_sub",
+                    "label": "Col 1 Subtext (Optional)",
+                    "name": "col1_sub",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmp_pbr_col1_style",
+                    "label": "Col 1 Badge Style",
+                    "name": "col1_style",
+                    "type": "select",
+                    "choices": {
+                        "default": "Normal Text",
+                        "advantage": "Green Glow Badge (Advantage)",
+                        "subpar": "Red Subpar Tag",
+                        "yes": "White Pill Tag (Yes)",
+                        "price": "Blue Price Highlight"
+                    },
+                    "default_value": "default"
+                },
+                {
+                    "key": "field_cmp_pbr_col2_val",
+                    "label": "Col 2 Value (HexaGale)",
+                    "name": "col2_val",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmp_pbr_col2_sub",
+                    "label": "Col 2 Subtext (Optional)",
+                    "name": "col2_sub",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmp_pbr_col2_style",
+                    "label": "Col 2 Badge Style",
+                    "name": "col2_style",
+                    "type": "select",
+                    "choices": {
+                        "default": "Normal Text",
+                        "advantage": "Green Glow Badge (Advantage)",
+                        "subpar": "Red Subpar Tag",
+                        "yes": "White Pill Tag (Yes)",
+                        "price": "Blue Price Highlight"
+                    },
+                    "default_value": "default"
+                },
+                {
+                    "key": "field_cmp_pbr_col3_val",
+                    "label": "Col 3 Value (Other Brand)",
+                    "name": "col3_val",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmp_pbr_col3_sub",
+                    "label": "Col 3 Subtext (Optional)",
+                    "name": "col3_sub",
+                    "type": "text"
+                },
+                {
+                    "key": "field_cmp_pbr_col3_style",
+                    "label": "Col 3 Badge Style",
+                    "name": "col3_style",
+                    "type": "select",
+                    "choices": {
+                        "default": "Normal Text",
+                        "advantage": "Green Glow Badge (Advantage)",
+                        "subpar": "Red Subpar Tag",
+                        "yes": "White Pill Tag (Yes)",
+                        "price": "Blue Price Highlight",
+                        "price_higher": "Strikethrough Price (price-higher)"
+                    },
+                    "default_value": "default"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_cmp_reviews",
+            "label": "7. Google Reviews",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_cmp_reviews_badge",
+            "label": "Badge",
+            "name": "cmp_reviews_badge",
+            "type": "text",
+            "default_value": "Google Reviews"
+        },
+        {
+            "key": "field_cmp_reviews_heading",
+            "label": "Heading (H2)",
+            "name": "cmp_reviews_heading",
+            "type": "text",
+            "default_value": "Loved by Homeowners Across Singapore"
+        },
+        {
+            "key": "field_cmp_reviews_sub",
+            "label": "Subtitle",
+            "name": "cmp_reviews_sub",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "Verified 5-star experiences from HDB, BTO, and Condo installations islandwide."
+        },
+        {
+            "key": "field_cmp_reviews_shortcode",
+            "label": "Google Reviews Shortcode",
+            "name": "cmp_reviews_shortcode",
+            "type": "text",
+            "default_value": "[trustindex no-registration=google]",
+            "instructions": "Paste your Trustindex, Elfsight, or Google Reviews plugin shortcode here."
+        },
+        {
+            "key": "field_tab_cmp_cta",
+            "label": "8. Final CTA",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_cmp_cta_title",
+            "label": "CTA Heading (H2)",
+            "name": "cmp_cta_title",
+            "type": "text",
+            "default_value": "Still unsure which model is <span class=\"aura-text\">right for you?</span>",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;right for you?&lt;/span&gt;"
+        },
+        {
+            "key": "field_cmp_cta_desc",
+            "label": "CTA Description",
+            "name": "cmp_cta_desc",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "Chat with a Smartvard specialist or book a free on-site measurement. Installation within 7 days, island-wide in Singapore."
+        },
+        {
+            "key": "field_cmp_cta_wa_btn",
+            "label": "WhatsApp Action Button",
+            "name": "cmp_cta_wa_btn",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_cmp_cta_sec_btn",
+            "label": "Secondary Action Button",
+            "name": "cmp_cta_sec_btn",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_tab_cmp_seo",
+            "label": "9. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_custom_cmp_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_cmp_schema",
+            "type": "textarea",
+            "rows": 6,
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; overrides here if needed."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-smartvard-vs-other-brands.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-smartvard-vs-other-brands.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "smartvard-vs-other-brands"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Smartvard vs Other Brands Comparison Page Content",
+    "show_in_rest": 0,
+    "modified": 1793884800
+}

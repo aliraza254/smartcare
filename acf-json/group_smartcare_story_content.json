@@ -1,0 +1,469 @@
+{
+    "key": "group_smartcare_story_content",
+    "title": "Our Story Page Content",
+    "fields": [
+        {
+            "key": "field_tab_story_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_hero_eyebrow",
+            "label": "Eyebrow",
+            "name": "story_hero_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Our Story"
+        },
+        {
+            "key": "field_story_hero_heading",
+            "label": "Heading (H1)",
+            "name": "story_hero_heading",
+            "type": "text",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;Singapore homes&lt;/span&gt;"
+        },
+        {
+            "key": "field_story_hero_lead",
+            "label": "Lead Paragraph",
+            "name": "story_hero_lead",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_story_hero_buttons",
+            "label": "Hero CTA Buttons",
+            "name": "story_hero_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_story_hbtn_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_story_hbtn_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_story_intro",
+            "label": "2. How It Began",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_intro_eyebrow",
+            "label": "Eyebrow",
+            "name": "story_intro_eyebrow",
+            "type": "text",
+            "default_value": "How it began"
+        },
+        {
+            "key": "field_story_intro_heading",
+            "label": "Lead Heading",
+            "name": "story_intro_heading",
+            "type": "text",
+            "instructions": "E.g. A smarter answer to Singapore's laundry problem."
+        },
+        {
+            "key": "field_story_intro_content",
+            "label": "Story Body Paragraphs",
+            "name": "story_intro_content",
+            "type": "wysiwyg",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0
+        },
+        {
+            "key": "field_story_intro_image",
+            "label": "Story Image / Media",
+            "name": "story_intro_image",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_tab_story_stats",
+            "label": "3. Stats Bar",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_stats",
+            "label": "Key Statistics / Counters",
+            "name": "story_stats",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Stat",
+            "sub_fields": [
+                {
+                    "key": "field_st_number",
+                    "label": "Stat Number / Value",
+                    "name": "number",
+                    "type": "text",
+                    "instructions": "E.g. 2021, 6, 7 days, Island-wide"
+                },
+                {
+                    "key": "field_st_label",
+                    "label": "Description Label",
+                    "name": "label",
+                    "type": "text",
+                    "instructions": "E.g. Founded in Singapore, Smartvard models, Ready to install"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_story_time",
+            "label": "4. Journey Timeline",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_time_eyebrow",
+            "label": "Eyebrow",
+            "name": "story_time_eyebrow",
+            "type": "text",
+            "default_value": "The journey"
+        },
+        {
+            "key": "field_story_time_heading",
+            "label": "Heading",
+            "name": "story_time_heading",
+            "type": "text",
+            "default_value": "From 2021 to today"
+        },
+        {
+            "key": "field_story_timeline",
+            "label": "Timeline Milestones",
+            "name": "story_timeline",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Milestone",
+            "sub_fields": [
+                {
+                    "key": "field_tl_year",
+                    "label": "Year / Period Tag",
+                    "name": "year",
+                    "type": "text",
+                    "instructions": "E.g. 2021, 2022 to 2024, 2025, 2026"
+                },
+                {
+                    "key": "field_tl_title",
+                    "label": "Milestone Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_tl_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        },
+        {
+            "key": "field_tab_story_vals",
+            "label": "5. Values",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_vals_eyebrow",
+            "label": "Eyebrow",
+            "name": "story_vals_eyebrow",
+            "type": "text",
+            "default_value": "What we stand for"
+        },
+        {
+            "key": "field_story_vals_heading",
+            "label": "Heading",
+            "name": "story_vals_heading",
+            "type": "text",
+            "default_value": "Built on a few simple beliefs"
+        },
+        {
+            "key": "field_story_values",
+            "label": "Company Value Cards",
+            "name": "story_values",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Value Card",
+            "sub_fields": [
+                {
+                    "key": "field_val_icon",
+                    "label": "Icon",
+                    "name": "icon_type",
+                    "type": "select",
+                    "choices": {
+                        "lightbulb": "Lightbulb (Innovation)",
+                        "leaf": "Leaf (Energy conscious)",
+                        "building": "HDB/Building (Made for Singapore)",
+                        "check": "Checkmark/Heart (Care & service)"
+                    },
+                    "default_value": "lightbulb"
+                },
+                {
+                    "key": "field_val_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_val_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        },
+        {
+            "key": "field_tab_story_show",
+            "label": "6. Showroom Panel",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_show_eyebrow",
+            "label": "Eyebrow",
+            "name": "story_show_eyebrow",
+            "type": "text",
+            "default_value": "Come say hello"
+        },
+        {
+            "key": "field_story_show_heading",
+            "label": "Heading",
+            "name": "story_show_heading",
+            "type": "text",
+            "default_value": "Visit our Kaki Bukit showroom"
+        },
+        {
+            "key": "field_story_show_lead",
+            "label": "Description",
+            "name": "story_show_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_story_show_note",
+            "label": "Service Note",
+            "name": "story_show_note",
+            "type": "textarea",
+            "rows": 2,
+            "instructions": "E.g. Island-wide service: free delivery and installation across Singapore..."
+        },
+        {
+            "key": "field_story_show_map",
+            "label": "Google Map Embed (Overrides Global)",
+            "name": "story_show_map",
+            "type": "textarea",
+            "instructions": "Leave blank to automatically inherit from Theme Settings.",
+            "rows": 3
+        },
+        {
+            "key": "field_story_show_addr",
+            "label": "Address (Overrides Global)",
+            "name": "story_show_addr",
+            "type": "text",
+            "instructions": "Leave blank to inherit from Theme Settings."
+        },
+        {
+            "key": "field_story_show_hours",
+            "label": "Opening Hours (Overrides Global)",
+            "name": "story_show_hours",
+            "type": "text",
+            "instructions": "Leave blank to inherit from Theme Settings."
+        },
+        {
+            "key": "field_story_show_phone",
+            "label": "Phone / WhatsApp (Overrides Global)",
+            "name": "story_show_phone",
+            "type": "text",
+            "instructions": "Leave blank to inherit from Theme Settings."
+        },
+        {
+            "key": "field_story_show_dirs_url",
+            "label": "Directions URL (Overrides Global)",
+            "name": "story_show_dirs_url",
+            "type": "url",
+            "instructions": "Leave blank to inherit from Theme Settings."
+        },
+        {
+            "key": "field_story_show_contact_url",
+            "label": "Contact Page URL",
+            "name": "story_show_contact_url",
+            "type": "url",
+            "default_value": "https://178smartcare.sg/get-in-touch-with-us/"
+        },
+        {
+            "key": "field_tab_story_faqs",
+            "label": "7. Company FAQs",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_faq_eyebrow",
+            "label": "Eyebrow",
+            "name": "story_faq_eyebrow",
+            "type": "text",
+            "default_value": "FAQs"
+        },
+        {
+            "key": "field_story_faq_heading",
+            "label": "Heading",
+            "name": "story_faq_heading",
+            "type": "text",
+            "default_value": "About 178 Smartcare"
+        },
+        {
+            "key": "field_story_faq_items",
+            "label": "FAQ Items",
+            "name": "story_faq_items",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add FAQ Question",
+            "sub_fields": [
+                {
+                    "key": "field_story_fq_q",
+                    "label": "Question",
+                    "name": "question",
+                    "type": "text"
+                },
+                {
+                    "key": "field_story_fq_a",
+                    "label": "Answer",
+                    "name": "answer",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_tab_story_cta",
+            "label": "8. Final CTA",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_cta_heading",
+            "label": "Heading",
+            "name": "story_cta_heading",
+            "type": "text",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;Smartvard story&lt;/span&gt;"
+        },
+        {
+            "key": "field_story_cta_lead",
+            "label": "Description",
+            "name": "story_cta_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_story_cta_buttons",
+            "label": "CTA Buttons",
+            "name": "story_cta_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_story_cbtn_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_story_cbtn_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_story_schema",
+            "label": "9. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_story_custom_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_story_schema",
+            "type": "textarea",
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; or tracking scripts here. Yoast SEO automatically handles standard meta tags and BreadcrumbList.",
+            "rows": 6
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-our-story.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-our-story.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "our-story"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1793360214
+}

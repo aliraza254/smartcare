@@ -1,0 +1,3003 @@
+{
+    "key": "group_smartcare_product_specs",
+    "title": "Smartcare Product Specifications & Landing Page Content",
+    "fields": [
+        {
+            "key": "field_tab_prod_hero",
+            "label": "1. Modern Design",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_hero_headline",
+            "label": "Hero Headline",
+            "name": "hero_headline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Modern Design. <span class=\"text-aura-gradient\">That Fits Beautifully into Your Home.<\/span>",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_subheadline",
+            "label": "Hero Subheadline \/ Pitch",
+            "name": "hero_subheadline",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Description paragraph beneath the headline.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_hero_btn_explore_text",
+            "label": "Primary Button Text",
+            "name": "hero_btn_explore_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Explore %s or Explore X7 Basic. Leave blank to hide button.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_btn_explore_link",
+            "label": "Primary Button Link \/ Anchor",
+            "name": "hero_btn_explore_link",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Anchor or URL, e.g. #models",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_btn_finishes_text",
+            "label": "Secondary Button Text",
+            "name": "hero_btn_finishes_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Two finishes. Leave blank to hide button.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_btn_finishes_link",
+            "label": "Secondary Button Link \/ Anchor",
+            "name": "hero_btn_finishes_link",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Anchor or URL, e.g. #finishes",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_hero_custom_image",
+            "label": "Hero Floating Showcase Image Override",
+            "name": "hero_custom_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Optional transparent PNG for the hero liquid glass stage.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0,
+            "mime_types": ""
+        },
+        {
+            "key": "field_tab_glance",
+            "label": "2. Smartvard at a glance",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_glance_eyebrow",
+            "label": "Section Eyebrow",
+            "name": "glance_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. SMARTVARD AT A GLANCE",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_glance_heading",
+            "label": "Section Heading",
+            "name": "glance_heading",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Built to dry, effortlessly.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_glance_stat_cards",
+            "label": "Stat Numerals Cards",
+            "name": "glance_stat_cards",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "button_label": "Add Stat Card",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_glance_stat_number",
+                    "label": "Stat Number \/ Value",
+                    "name": "stat_number",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. 0, 35, 4",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_glance_stat_cards"
+                },
+                {
+                    "key": "field_glance_stat_unit",
+                    "label": "Stat Unit (Optional)",
+                    "name": "stat_unit",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. kg, Pole, °C, %",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_glance_stat_cards"
+                },
+                {
+                    "key": "field_glance_stat_label",
+                    "label": "Stat Label",
+                    "name": "stat_label",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. Turbo drying fans, Max lifting capacity, 9 Bars 10 Inbuilt Clips",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_glance_stat_cards"
+                },
+                {
+                    "key": "field_glance_stat_color",
+                    "label": "Color Gradient",
+                    "name": "stat_color",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "cyan_blue": "Cyan to Blue",
+                        "purple_pink": "Purple to Pink",
+                        "pink_rose": "Pink to Rose",
+                        "amber_orange": "Amber to Orange"
+                    },
+                    "default_value": "cyan_blue",
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "return_format": "value",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_glance_stat_cards"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_spotlight",
+            "label": "3. Spotlight Model Card (Old)",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_spotlight_layout_mode",
+            "label": "Active Section 3 Layout",
+            "name": "spotlight_layout_mode",
+            "aria-label": "",
+            "type": "button_group",
+            "instructions": "Select which Section 3 layout renders on this product page. Existing products default to Classic Model Card (Old). Configure New layout fields in Tab 3b next to this tab.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "classic": "Classic Model Card (Old)",
+                "scroll_expansion": "Scroll Expansion Showcase (New)"
+            },
+            "default_value": "classic",
+            "allow_null": 0,
+            "layout": "horizontal",
+            "return_format": "value"
+        },
+        {
+            "key": "field_spotlight_section_eyebrow",
+            "label": "Spotlight Card Eyebrow",
+            "name": "spotlight_section_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. SMARTVARD",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spotlight_section_title",
+            "label": "Spotlight Card Heading",
+            "name": "spotlight_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Meet %s (inserts product name automatically)",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spotlight_section_subtitle",
+            "label": "Spotlight Card Subtitle \/ Pitch",
+            "name": "spotlight_section_subtitle",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Summary paragraph above the model card.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_spotlight_badge",
+            "label": "Card Badge Text (Optional)",
+            "name": "spotlight_badge",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Badge placed inside image stage. E.g. %s · SMARTVARD. Leave blank to auto-generate.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spotlight_tagline",
+            "label": "Card Tagline \/ Lead",
+            "name": "spotlight_tagline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Maximum power, single-scissor strength.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spotlight_specs_pills",
+            "label": "Feature Spec Pills",
+            "name": "spotlight_specs_pills",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "button_label": "Add Spec Pill",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_spotlight_pill_text",
+                    "label": "Pill Text",
+                    "name": "pill_text",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. 35 kg lifting capacity, Single X, Ambient light",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_spotlight_specs_pills"
+                },
+                {
+                    "key": "field_spotlight_pill_style",
+                    "label": "Pill Accent Style",
+                    "name": "pill_style",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "default": "Slate Neutral",
+                        "cyan": "Cyan Accent",
+                        "purple": "Purple Accent",
+                        "pink": "Pink Accent"
+                    },
+                    "default_value": "default",
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "return_format": "value",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_spotlight_specs_pills"
+                }
+            ]
+        },
+        {
+            "key": "field_spotlight_enquire_btn_text",
+            "label": "Enquire Button Text",
+            "name": "spotlight_enquire_btn_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Enquire Now. Leave blank to hide button.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spotlight_enquire_btn_link",
+            "label": "Enquire Button Custom Link",
+            "name": "spotlight_enquire_btn_link",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Custom link or leave blank to automatically open WhatsApp chat.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spotlight_compare_btn_text",
+            "label": "Specifications Modal Button Text",
+            "name": "spotlight_compare_btn_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. View Detailed Specifications",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_scroll_expansion",
+            "label": "3b. Scroll Expansion Showcase (New)",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_expand_media_mode",
+            "label": "Expansion Media Type",
+            "name": "expand_media_mode",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "Choose which single media format renders inside the Scroll Expansion stage when \"Scroll Expansion Showcase (New)\" is selected in Tab 3.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "video": "MP4 Video Clip",
+                "image": "Studio Image",
+                "youtube": "YouTube Video"
+            },
+            "default_value": "video",
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_expand_bg_image",
+            "label": "Expansion Ambient Background Image",
+            "name": "expand_bg_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Fullscreen interior\/atmosphere image behind the centered card before expansion (fades out as user scrolls).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0,
+            "mime_types": ""
+        },
+        {
+            "key": "field_expand_video_file",
+            "label": "Expansion Video File (MP4 \/ WebM)",
+            "name": "expand_video_file",
+            "aria-label": "",
+            "type": "file",
+            "instructions": "Select or upload the MP4 video clip from Media Library.",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "video"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "library": "all",
+            "mime_types": "mp4,webm,mov",
+            "min_size": 0,
+            "max_size": 0
+        },
+        {
+            "key": "field_expand_video_url",
+            "label": "Or External Video URL (Optional)",
+            "name": "expand_video_url",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Optional direct MP4 URL if not using Media Library upload above.",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "video"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_expand_video_poster",
+            "label": "Video Poster Image (Before Scroll)",
+            "name": "expand_video_poster",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Still frame shown before expansion starts. Leave blank to reuse Hero \/ Featured Product image.",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "video"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0,
+            "mime_types": ""
+        },
+        {
+            "key": "field_expand_center_image",
+            "label": "Expansion Studio Image",
+            "name": "expand_center_image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "High-resolution product image for Image mode. Leave blank to reuse Hero \/ Featured Product image.",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "image"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0,
+            "mime_types": ""
+        },
+        {
+            "key": "field_expand_youtube_url",
+            "label": "Expansion YouTube URL Override",
+            "name": "expand_youtube_url",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Optional YouTube URL. Leave blank to automatically reuse the YouTube URL from Tab 7 (Video Showcase).",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "youtube"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_expand_video_start",
+            "label": "Clip Start Time (Seconds, Optional)",
+            "name": "expand_video_start",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Optional playback start time in seconds (e.g. 9). Leave blank to start at 0s.",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "video"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "youtube"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "min": 0,
+            "step": 1,
+            "default_value": "",
+            "max": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_video_end",
+            "label": "Clip End Time (Seconds, Optional)",
+            "name": "expand_video_end",
+            "aria-label": "",
+            "type": "number",
+            "instructions": "Optional loop end time in seconds (e.g. 39). Leave blank to play the full video.",
+            "required": false,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "video"
+                    }
+                ],
+                [
+                    {
+                        "field": "field_expand_media_mode",
+                        "operator": "==",
+                        "value": "youtube"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "min": 0,
+            "step": 1,
+            "default_value": "",
+            "max": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_section_eyebrow",
+            "label": "Editorial Eyebrow",
+            "name": "expand_section_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. SMARTVARD · X6 PRO",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_split_prefix",
+            "label": "Split Overlay First Word",
+            "name": "expand_split_prefix",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Top word of the centered split title before scrolling (e.g. Meet). Leave blank to omit.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_section_title",
+            "label": "Split Overlay Second Line \/ Section Title",
+            "name": "expand_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Main model title shown in overlay split (e.g. %s or X6 Pro — %s inserts product name automatically).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_tagline",
+            "label": "Tagline \/ Editorial Headline",
+            "name": "expand_tagline",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Shown beneath the centered card before expansion and as the main heading after expansion (e.g. Maximum power, single-scissor strength.).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_scroll_hint",
+            "label": "Scroll Prompt Label",
+            "name": "expand_scroll_hint",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Pill prompt beneath card before scrolling (e.g. Scroll to expand). Leave blank to hide prompt.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_section_subtitle",
+            "label": "Editorial Description \/ Pitch",
+            "name": "expand_section_subtitle",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Description paragraph shown in the revealed Editorial Header (supports HTML span highlights).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_expand_enquire_btn_text",
+            "label": "Enquire Button Text",
+            "name": "expand_enquire_btn_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Enquire Now. Leave blank to hide button.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_enquire_btn_link",
+            "label": "Enquire Button Custom Link",
+            "name": "expand_enquire_btn_link",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Custom link or leave blank to automatically open WhatsApp chat.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_compare_btn_text",
+            "label": "Scroll-to-Specs Button Text",
+            "name": "expand_compare_btn_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. View Detailed Specifications (scrolls smoothly to the inline specifications panel).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_expand_bento_custom_cards",
+            "label": "Custom 4-Tile Bento Cards Override (Optional)",
+            "name": "expand_bento_custom_cards",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "0": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_prod_finishes",
+            "label": "4. Finishes &amp; Swatches",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_finishes_section_eyebrow",
+            "label": "Finishes Section Eyebrow",
+            "name": "finishes_section_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Take a closer look",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_finishes_section_title",
+            "label": "Finishes Section Heading",
+            "name": "finishes_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Two finishes. One statement.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_finishes_section_subtitle",
+            "label": "Finishes Section Description",
+            "name": "finishes_section_subtitle",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Introductory copy for the finish switcher.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_product_finishes",
+            "label": "Available Finishes",
+            "name": "product_finishes",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "button_label": "Add Finish Swatch",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_finish_id",
+                    "label": "Finish ID \/ Slug",
+                    "name": "finish_id",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Unique identifier in lowercase, e.g. graphite or white",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_product_finishes"
+                },
+                {
+                    "key": "field_finish_name",
+                    "label": "Finish Name",
+                    "name": "finish_name",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "Display name, e.g. Matte Black or Matte White",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_product_finishes"
+                },
+                {
+                    "key": "field_finish_color_hex",
+                    "label": "Swatch Color",
+                    "name": "finish_color_hex",
+                    "aria-label": "",
+                    "type": "color_picker",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#18181b",
+                    "enable_opacity": false,
+                    "custom_palette_source": "",
+                    "palette_colors": "",
+                    "show_color_wheel": true,
+                    "return_format": "string",
+                    "parent_repeater": "field_product_finishes"
+                },
+                {
+                    "key": "field_finish_image",
+                    "label": "Finish Image",
+                    "name": "finish_image",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "preview_size": "medium",
+                    "library": "all",
+                    "min_width": 0,
+                    "min_height": 0,
+                    "min_size": 0,
+                    "max_width": 0,
+                    "max_height": 0,
+                    "max_size": 0,
+                    "mime_types": "",
+                    "parent_repeater": "field_product_finishes"
+                },
+                {
+                    "key": "field_finish_caption",
+                    "label": "Finish Caption",
+                    "name": "finish_caption",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "Live updating description shown beneath the preview stage.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "rows": 2,
+                    "default_value": "",
+                    "new_lines": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "parent_repeater": "field_product_finishes"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_tech_specs",
+            "label": "5. Technical Specifications",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_tech_specs_eyebrow",
+            "label": "Inline Specs Eyebrow",
+            "name": "tech_specs_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. TECHNICAL SPECIFICATIONS",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tech_specs_title",
+            "label": "Inline Specs Heading",
+            "name": "tech_specs_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. %s Details (inserts product name automatically)",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_clips",
+            "label": "Inbuilt Clips",
+            "name": "spec_clips",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "0": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_aura_beam_label",
+            "label": "AuraBeam Label Override (Optional)",
+            "name": "spec_aura_beam_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional display text when AuraBeam is enabled in Tab 9 (e.g. Dual AuraBeam). Leave blank to display AuraBeam automatically.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_poles_label",
+            "label": "Poles Heading Override (Optional)",
+            "name": "spec_poles_label",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional heading for Tab 9 Drying Poles in Technical Specifications (e.g. Poles or Extendable Poles). Leave blank for default (Poles for Helios\/HexaGale, Extendable Poles for other models).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_base_unit",
+            "label": "Base Unit Dimensions",
+            "name": "spec_base_unit",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. 130 cm × 35 cm (displayed in Dimensions group).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_width_recommended",
+            "label": "Poles Width Recommendation Note (Optional)",
+            "name": "spec_width_recommended",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Optional suffix shown beside Tab 9 Poles Width, e.g. (90 cm recommended).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_energy_items",
+            "label": "Energy Consumption Cards",
+            "name": "spec_energy_items",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Component power ratings (e.g. LED \/ 24W × 2, Heater \/ 400W × 2 (50°C), Fan \/ 20W × 2 (6 m\/s), Lifting Motor \/ 45W).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "button_label": "Add Energy Item",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_energy_comp_name",
+                    "label": "Component Name",
+                    "name": "component_name",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_spec_energy_items"
+                },
+                {
+                    "key": "field_energy_comp_detail",
+                    "label": "Power \/ Rating Detail",
+                    "name": "consumption_detail",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_spec_energy_items"
+                }
+            ]
+        },
+        {
+            "key": "field_spec_electrical_options",
+            "label": "Electrical Requirements &amp; Installation Chips",
+            "name": "spec_electrical_options",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "e.g. Light point, 6A Wires, Wall socket \/ powerpoint (for 3-pin plug), Free Standard Installation.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "table",
+            "button_label": "Add Electrical Requirement",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_electrical_opt_label",
+                    "label": "Requirement \/ Note",
+                    "name": "option_label",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_spec_electrical_options"
+                },
+                {
+                    "key": "field_electrical_opt_hl",
+                    "label": "Highlight Chip (Cyan)",
+                    "name": "is_highlighted",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": 0,
+                    "ui": 1,
+                    "message": "",
+                    "ui_on_text": "",
+                    "ui_off_text": "",
+                    "parent_repeater": "field_spec_electrical_options"
+                }
+            ]
+        },
+        {
+            "key": "field_technical_specifications",
+            "label": "Additional \/ Legacy Specification Rows (Optional)",
+            "name": "technical_specifications",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Core specs (Capacity, Scissor, Fans, Heaters, Lighting, Control, Poles, Width) sync automatically from Tab 9. Existing rows are preserved for extra items and automatic migration fallback.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "button_label": "Add Extra Specification Row",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_tech_feat_name",
+                    "label": "Feature Name",
+                    "name": "feature_name",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. Lifting Capacity, Scissor Mechanism, Drying System, Ambient Lighting, Energy Consumption",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_technical_specifications"
+                },
+                {
+                    "key": "field_tech_feat_value",
+                    "label": "Feature Value",
+                    "name": "feature_value",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "Value string or bulleted list (e.g. 35 kg, or • LED: 24W White Lightn• Lifting Motor: 45W)",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "rows": 3,
+                    "default_value": "",
+                    "new_lines": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "parent_repeater": "field_technical_specifications"
+                },
+                {
+                    "key": "field_tech_feat_highlight",
+                    "label": "Highlight Accent Style",
+                    "name": "feature_highlight",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "default": "Normal (White \/ Slate)",
+                        "cyan": "Cyan Accent",
+                        "pink": "Ambient Pink Accent",
+                        "gradient": "Cyan to Purple Gradient"
+                    },
+                    "default_value": "default",
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "return_format": "value",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_technical_specifications"
+                }
+            ]
+        },
+        {
+            "key": "field_tech_specs_cta_text",
+            "label": "Specs Footer Note",
+            "name": "tech_specs_cta_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Questions about your ceiling space? Chat with our specialist.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tech_specs_cta_btn_text",
+            "label": "Specs Footer Button Text",
+            "name": "tech_specs_cta_btn_text",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. WhatsApp Specialist. Leave blank to hide button.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tech_specs_cta_btn_link",
+            "label": "Specs Footer Button Link",
+            "name": "tech_specs_cta_btn_link",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "Custom link or leave blank to automatically open WhatsApp chat.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_warranty",
+            "label": "6. Warranty &amp; Peace of Mind",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_warranty_section_eyebrow",
+            "label": "Warranty Section Eyebrow",
+            "name": "warranty_section_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Guaranteed Reliability",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_warranty_section_title",
+            "label": "Warranty Section Heading",
+            "name": "warranty_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Built to Last. Backed for Peace of Mind.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_warranty_section_subtitle",
+            "label": "Warranty Section Description",
+            "name": "warranty_section_subtitle",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Description paragraph beneath the warranty heading.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_warranty_cards",
+            "label": "Warranty Cards",
+            "name": "warranty_cards",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "button_label": "Add Warranty Card",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_wcard_eyebrow",
+                    "label": "Card Eyebrow",
+                    "name": "card_eyebrow",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. Comprehensive Coverage or Core Performance",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_warranty_cards"
+                },
+                {
+                    "key": "field_wcard_title",
+                    "label": "Card Title",
+                    "name": "card_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "e.g. 2-Year Parts Warranty or 5-Year Motor Warranty",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_warranty_cards"
+                },
+                {
+                    "key": "field_wcard_desc",
+                    "label": "Card Description",
+                    "name": "card_desc",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "Coverage details and warranty terms.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "rows": 3,
+                    "default_value": "",
+                    "new_lines": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "parent_repeater": "field_warranty_cards"
+                },
+                {
+                    "key": "field_wcard_icon",
+                    "label": "Card Icon Type",
+                    "name": "card_icon",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "shield": "Shield \/ Warranty Check",
+                        "motor": "Gear \/ Lifting Motor"
+                    },
+                    "default_value": "shield",
+                    "allow_null": 0,
+                    "multiple": 0,
+                    "ui": 1,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "return_format": "value",
+                    "create_options": 0,
+                    "save_options": 0,
+                    "parent_repeater": "field_warranty_cards"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_prod_video",
+            "label": "7. Video Showcase",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_video_section_eyebrow",
+            "label": "Video Section Eyebrow",
+            "name": "video_section_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Watch in action",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_video_section_title",
+            "label": "Video Section Heading",
+            "name": "video_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. See %s in Operation",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_video_section_subtitle",
+            "label": "Video Section Description",
+            "name": "video_section_subtitle",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Short summary of the video demonstration.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_product_videos",
+            "label": "Showcase Videos",
+            "name": "product_videos",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "Add 1 or more YouTube videos. 1 video displays as the classic single cinema player; 2+ videos display as a Theater Player with a clickable thumbnail playlist below.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "button_label": "Add Video",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_product_video_title",
+                    "label": "Video Title \/ Pill Label (Optional)",
+                    "name": "video_title",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "0": false,
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_product_videos"
+                },
+                {
+                    "key": "field_product_video_url",
+                    "label": "YouTube Video URL",
+                    "name": "youtube_url",
+                    "aria-label": "",
+                    "type": "url",
+                    "instructions": "YouTube watch, share (youtu.be), or embed URL.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "placeholder": "",
+                    "parent_repeater": "field_product_videos"
+                },
+                {
+                    "key": "field_product_video_poster",
+                    "label": "Custom Cover \/ Poster Image (Optional)",
+                    "name": "custom_poster",
+                    "aria-label": "",
+                    "type": "image",
+                    "instructions": "Optional custom cover image. Leave empty to use the high-definition YouTube thumbnail automatically.",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "url",
+                    "preview_size": "medium",
+                    "library": "all",
+                    "min_width": 0,
+                    "min_height": 0,
+                    "min_size": 0,
+                    "max_width": 0,
+                    "max_height": 0,
+                    "max_size": 0,
+                    "mime_types": "",
+                    "parent_repeater": "field_product_videos"
+                }
+            ]
+        },
+        {
+            "key": "field_product_youtube_url",
+            "label": "Legacy Single YouTube URL (Fallback)",
+            "name": "product_youtube_url",
+            "aria-label": "",
+            "type": "url",
+            "instructions": "Optional fallback embed\/YouTube URL used automatically if Showcase Videos repeater above is empty.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_video_custom_poster",
+            "label": "Legacy Custom Video Poster (Fallback)",
+            "name": "video_custom_poster",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Optional fallback cover image when using the Legacy Single YouTube URL above.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "url",
+            "preview_size": "medium",
+            "library": "all",
+            "min_width": 0,
+            "min_height": 0,
+            "min_size": 0,
+            "max_width": 0,
+            "max_height": 0,
+            "max_size": 0,
+            "mime_types": ""
+        },
+        {
+            "key": "field_tab_comparator_reviews",
+            "label": "8. Model Comparator &amp; Reviews",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_enable_model_comparator",
+            "label": "Enable Model Comparison Tool",
+            "name": "enable_model_comparator",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "Toggle to show or hide the interactive side-by-side comparison tool (#svc-tool).",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_compare_section_eyebrow",
+            "label": "Comparator Section Eyebrow",
+            "name": "compare_section_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Build Your Comparison",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_compare_section_title",
+            "label": "Comparator Section Heading",
+            "name": "compare_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Compare Smart Laundry Systems At A Glance",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_compare_section_subtitle",
+            "label": "Comparator Section Description",
+            "name": "compare_section_subtitle",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Description paragraph above the comparison matrix.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_reviews_section_eyebrow",
+            "label": "Reviews Section Eyebrow",
+            "name": "reviews_section_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Verified Homeowner Experiences",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_reviews_section_title",
+            "label": "Reviews Section Heading",
+            "name": "reviews_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Loved by Over 5,000+ Singapore Homes",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_reviews_section_subtitle",
+            "label": "Reviews Section Description",
+            "name": "reviews_section_subtitle",
+            "aria-label": "",
+            "type": "textarea",
+            "instructions": "Introductory copy for the Google reviews section.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "rows": 3,
+            "default_value": "",
+            "new_lines": "",
+            "maxlength": "",
+            "placeholder": ""
+        },
+        {
+            "key": "field_product_reviews_shortcode",
+            "label": "Google Reviews Widget Shortcode",
+            "name": "product_reviews_shortcode",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. [trustindex no-registration=google]. If left empty, the reviews section will be hidden.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_prod_specs",
+            "label": "9. Comparator Matrix Specs",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_prod_tier",
+            "label": "Product Tier \/ Badge",
+            "name": "product_tier",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Flagship": "Flagship",
+                "Premium": "Premium",
+                "Value": "Value",
+                "Essential": "Essential",
+                "Entry": "Entry"
+            },
+            "default_value": "Value",
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "return_format": "value",
+            "create_options": 0,
+            "save_options": 0
+        },
+        {
+            "key": "field_spec_remote",
+            "label": "Remote Control Included",
+            "name": "spec_remote",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_app",
+            "label": "App Control (Smart Life \/ Tuya)",
+            "name": "spec_app",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_voice",
+            "label": "Voice Control",
+            "name": "spec_voice",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_onetouch",
+            "label": "Lift to Stop and Raise",
+            "name": "spec_onetouch",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_obstacle",
+            "label": "Obstacle Encountered Stop",
+            "name": "spec_obstacle",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_led",
+            "label": "LED Light",
+            "name": "spec_led",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_indicator",
+            "label": "Aura Beam Indicator Light",
+            "name": "spec_indicator",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_uv",
+            "label": "UV Sterilisation",
+            "name": "spec_uv",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_ion",
+            "label": "IonHalo (Ioniser)",
+            "name": "spec_ion",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 1,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_mite",
+            "label": "DustHalo (Mite Removal)",
+            "name": "spec_mite",
+            "aria-label": "",
+            "type": "true_false",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": 0,
+            "ui": 1,
+            "message": "",
+            "ui_on_text": "",
+            "ui_off_text": ""
+        },
+        {
+            "key": "field_spec_fans",
+            "label": "Turbo Fans Description",
+            "name": "spec_fans",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 2 fans, 6 fans, or No",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_speed",
+            "label": "Airflow Speed",
+            "name": "spec_speed",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 6 m\/s or 8 m\/s",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_heaters",
+            "label": "Heaters Description",
+            "name": "spec_heaters",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 2 heaters, 6 heaters, or Fan only",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_temp",
+            "label": "Hot Air Temperature",
+            "name": "spec_temp",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 50°C, 60°C, or Fan only",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_poles",
+            "label": "Drying Poles",
+            "name": "spec_poles",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 4 poles 9 Bars",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_ext_length",
+            "label": "Extendable Poles Length",
+            "name": "spec_ext_length",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 130cm to 220cm",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_width",
+            "label": "Width",
+            "name": "spec_width",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 58cm",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_dropdown",
+            "label": "Drop Down Distance",
+            "name": "spec_dropdown",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 130cm",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_capacity",
+            "label": "Lifting Capacity",
+            "name": "spec_capacity",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 35 kg or 50 kg",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_scissor",
+            "label": "Scissor Mechanism",
+            "name": "spec_scissor",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. Single X or Double X",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_parts_warranty",
+            "label": "Parts Warranty",
+            "name": "spec_parts_warranty",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 2 years",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_spec_motor_warranty",
+            "label": "Motor Warranty",
+            "name": "spec_motor_warranty",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "E.g. 5 years",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_tab_faqs_schema",
+            "label": "10. FAQs &amp; Schema",
+            "name": "",
+            "aria-label": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placement": "top",
+            "endpoint": 0,
+            "selected": 0
+        },
+        {
+            "key": "field_faqs_section_eyebrow",
+            "label": "FAQs Section Eyebrow",
+            "name": "faqs_section_eyebrow",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. FAQs",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_faqs_section_title",
+            "label": "FAQs Section Heading",
+            "name": "faqs_section_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "e.g. Automated laundry, answered.",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        },
+        {
+            "key": "field_product_faqs",
+            "label": "Product FAQs (Accordion)",
+            "name": "product_faqs",
+            "aria-label": "",
+            "type": "repeater",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "row",
+            "button_label": "Add FAQ Item",
+            "min": 0,
+            "max": 0,
+            "rows_per_page": 20,
+            "collapsed": "",
+            "sub_fields": [
+                {
+                    "key": "field_prod_faq_q",
+                    "label": "Question",
+                    "name": "question",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_product_faqs"
+                },
+                {
+                    "key": "field_prod_faq_a",
+                    "label": "Answer",
+                    "name": "answer",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": false,
+                    "conditional_logic": false,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "rows": 3,
+                    "default_value": "",
+                    "new_lines": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "parent_repeater": "field_product_faqs"
+                }
+            ]
+        },
+        {
+            "key": "field_custom_product_schema",
+            "label": "Custom Extra JSON-LD Schema \/ Meta",
+            "name": "custom_product_schema",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": false,
+            "conditional_logic": false,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "0": false,
+            "default_value": "",
+            "maxlength": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "product"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Smartcare WooCommerce Product Specifications and Landing Page Fields",
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "modified": 1795080562
+}

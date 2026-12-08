@@ -1,0 +1,84 @@
+{
+    "key": "group_smartcare_product_showcase",
+    "title": "Product Showcase Settings & Content",
+    "fields": [
+        {
+            "key": "field_tab_3d_viewer",
+            "label": "3D Model Viewer",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_enable_3d_viewer",
+            "label": "Enable 3D Model Viewer",
+            "name": "enable_3d_viewer",
+            "type": "true_false",
+            "instructions": "Toggle to enable 3D viewer. When enabled, a \"View in 3D\" button appears on the product image stage which opens the interactive 3D modal.",
+            "default_value": 0,
+            "ui": 1
+        },
+        {
+            "key": "field_product_3d_model_file",
+            "label": "3D Model File (Black / Grey Variant) (.glb / URL)",
+            "name": "product_3d_model_file",
+            "type": "text",
+            "instructions": "Enter the full URL of the .glb/.gltf file for the Black/Grey variation or upload via media library.",
+            "placeholder": "https://example.com/wp-content/uploads/model-black.glb",
+            "conditional_logic": 0
+        },
+        {
+            "key": "field_product_3d_model_file_white",
+            "label": "3D Model File (White Variant) (.glb / URL)",
+            "name": "product_3d_model_file_white",
+            "type": "text",
+            "instructions": "Enter the full URL of the .glb/.gltf file for the White variation or upload via media library.",
+            "placeholder": "https://example.com/wp-content/uploads/model-white.glb",
+            "conditional_logic": 0
+        },
+        {
+            "key": "field_product_3d_poster",
+            "label": "3D Model Poster (Placeholder Image)",
+            "name": "product_3d_poster",
+            "type": "image",
+            "instructions": "Optional poster image shown while the 3D model is downloading.",
+            "return_format": "url",
+            "preview_size": "thumbnail",
+            "library": "all",
+            "conditional_logic": 0
+        },
+        {
+            "key": "field_tab_installation_guide",
+            "label": "Installation Guide",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_installation_guide_image",
+            "label": "Installation Guide Image",
+            "name": "installation_guide_image",
+            "type": "image",
+            "instructions": "Upload or select the installation clearance diagram image shown when the user clicks 'Installation Guides Click here'.",
+            "return_format": "url",
+            "preview_size": "medium",
+            "library": "all"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "product"
+            }
+        ]
+    ],
+    "menu_order": 10,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Custom fields for 3D Viewer on single product pages.",
+    "modified": 1793720000
+}

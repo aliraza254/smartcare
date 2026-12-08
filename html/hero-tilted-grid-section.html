@@ -1,0 +1,685 @@
+<!-- ================================================================= -->
+<!--  SMARTVARD NEW 3D TILTED CYLINDRICAL GRID HERO SECTION             -->
+<!--  Drop-in replacement for .svp-hero in html/home.html               -->
+<!--  Self-contained: Scoped CSS (.svp-hero-tilted) + HTML + JS         -->
+<!-- ================================================================= -->
+
+<style>
+/* ===================== SCOPED HERO (.svp-hero-tilted) ===================== */
+.svp-hero-tilted, .svp-hero-tilted * { box-sizing: border-box; margin: 0; padding: 0; }
+
+.svp-hero-tilted {
+  --blk: #000000;
+  --pg: #0a0a0c;
+  --pg2: #101014;
+  --wht: #f5f5f7;
+  --grey: #a1a1a6;
+  --ash: #6e6e73;
+  --line: rgba(255, 255, 255, 0.12);
+  --accent: #2997ff;
+  --font-stack: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, Arial, sans-serif;
+  
+  position: relative;
+  width: 100vw;
+  max-width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  overflow: hidden;
+  background: #000;
+  padding-top: 108px;
+  padding-bottom: 28px;
+  font-family: var(--font-stack);
+  color: var(--wht);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Background Ambient Glow */
+.svp-hero-tilted .grad-radial {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: 
+    radial-gradient(100% 50% at 50% 0%, rgba(41, 151, 255, 0.14) 0%, transparent 65%),
+    radial-gradient(60% 40% at 50% 60%, rgba(138, 43, 226, 0.07) 0%, transparent 70%);
+}
+
+/* Top Content */
+.svp-hero-tilted .hero-top {
+  position: relative;
+  z-index: 5;
+  max-width: 980px;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.svp-hero-tilted .brandline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #f5f5f7;
+  margin-bottom: 14px;
+  opacity: 0.9;
+}
+.svp-hero-tilted .brandline .dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: inline-block;
+}
+
+.svp-hero-tilted h1 {
+  font-size: clamp(44px, 7.5vw, 92px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #f5f5f7;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+/* Signature AURA text (Live site CSS) */
+@keyframes sv-aura-text {
+  to { background-position: 300% 0; }
+}
+.svp-hero-tilted .aura-text {
+  background: linear-gradient(135deg, #38bdf8 0%, #a855f7 50%, #ec4899 100%);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: sv-aura-text 6s linear infinite;
+  filter: drop-shadow(0 0 16px rgba(168, 85, 247, 0.25));
+  display: inline-block;
+}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){
+  .svp-hero-tilted .aura-text { color: #2997ff; -webkit-text-fill-color: #2997ff; }
+}
+
+.svp-hero-tilted .tag {
+  font-size: clamp(20px, 2.6vw, 30px);
+  font-weight: 600;
+  color: #f5f5f7;
+  margin-top: 14px;
+  letter-spacing: -0.015em;
+}
+
+.svp-hero-tilted .lead {
+  font-size: clamp(15px, 1.8vw, 19px);
+  color: var(--grey);
+  max-width: 52ch;
+  margin: 16px auto 0;
+  font-weight: 400;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+/* 3D Cylindrical Reel Stage */
+.svp-hero-tilted .sv-tilted-reel-wrapper {
+  position: relative;
+  width: 100%;
+  height: clamp(460px, 52vh, 560px);
+  margin: 20px 0;
+  overflow: hidden;
+  contain: layout style;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  z-index: 3;
+}
+.svp-hero-tilted .sv-tilted-reel-wrapper:active {
+  cursor: grabbing;
+}
+
+.svp-hero-tilted .sv-tilted-stage {
+  position: absolute;
+  inset: 0;
+  pointer-events: auto;
+  transition: opacity 0.6s ease;
+}
+
+.svp-hero-tilted .tgh-tile {
+  position: absolute;
+  transform-style: preserve-3d;
+  will-change: transform;
+  cursor: pointer;
+}
+
+.svp-hero-tilted .tgh-strip {
+  position: absolute;
+  top: 0;
+  overflow: hidden;
+  background: radial-gradient(135% 120% at 50% 20%, #1c1c24 0%, #0a0a0e 100%);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+.svp-hero-tilted .tgh-strip.strip-first {
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+.svp-hero-tilted .tgh-strip.strip-last {
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.svp-hero-tilted .tgh-strip img {
+  position: absolute;
+  top: 0;
+  max-width: none;
+  object-fit: contain;
+  pointer-events: none;
+  padding: 16px;
+  box-sizing: border-box;
+  filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.7));
+  transition: filter 0.3s ease;
+}
+
+.svp-hero-tilted .sv-tilted-reel-wrapper:hover .tgh-tile {
+  animation-play-state: paused !important;
+}
+.svp-hero-tilted .tgh-tile:hover .tgh-strip {
+  background: radial-gradient(135% 120% at 50% 20%, #262633 0%, #0f0f16 100%);
+  border-color: rgba(41, 151, 255, 0.4);
+}
+
+.svp-hero-tilted .tgh-card-tooltip {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(14, 14, 18, 0.92);
+  border: 1px solid var(--line);
+  border-radius: 980px;
+  padding: 7px 20px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 30;
+}
+.svp-hero-tilted .tgh-card-tooltip.active {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+.svp-hero-tilted .tgh-card-tooltip .tt-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+.svp-hero-tilted .tgh-card-tooltip .tt-badge {
+  font-size: 11.5px;
+  padding: 2px 9px;
+  border-radius: 980px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--grey);
+}
+
+/* Bottom CTA & Trust */
+.svp-hero-tilted .hero-bottom {
+  position: relative;
+  z-index: 5;
+  max-width: 1040px;
+  width: 100%;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.svp-hero-tilted .cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px 24px;
+}
+
+.svp-hero-tilted .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 28px;
+  border-radius: 980px;
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.2s, background 0.2s, color 0.2s, opacity 0.2s;
+  line-height: 1;
+  text-decoration: none;
+  font-family: inherit;
+}
+.svp-hero-tilted .btn-blue {
+  background: #2997ff;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(41, 151, 255, 0.35);
+}
+.svp-hero-tilted .btn-blue:hover {
+  background: #0077ed;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(41, 151, 255, 0.5);
+}
+.svp-hero-tilted .btn-outline {
+  background: transparent;
+  color: #f5f5f7;
+  border-color: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.svp-hero-tilted .btn-outline:hover {
+  background: #f5f5f7;
+  color: #000;
+  border-color: #f5f5f7;
+  transform: translateY(-2px);
+}
+.svp-hero-tilted .btn-ghost {
+  background: transparent;
+  color: #2997ff;
+  border-color: transparent;
+  padding: 12px 8px;
+  font-size: 17px;
+}
+.svp-hero-tilted .btn-ghost:hover {
+  text-decoration: underline;
+}
+.svp-hero-tilted .chev {
+  font-size: 19px;
+  line-height: 1;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+.svp-hero-tilted .btn:hover .chev {
+  transform: translateX(3px);
+}
+
+@keyframes sv-aura-slide {
+  to { background-position: 300% 0; }
+}
+.svp-hero-tilted .btn-aura {
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+}
+.svp-hero-tilted .btn-aura::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(90deg, #ff3b3b, #ff8a2c, #ffe53b, #37d67a, #33c4ff, #5b6bff, #b15bff, #ff3b3b);
+  background-size: 300% 100%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: sv-aura-slide 6s linear infinite;
+  pointer-events: none;
+}
+
+.svp-hero-tilted .scroll-price {
+  color: var(--grey);
+  font-size: 14.5px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  opacity: 0.85;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 18px;
+  width: 100%;
+}
+.svp-hero-tilted .scroll-price span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .svp-hero-tilted { padding-top: 88px; }
+  .svp-hero-tilted .sv-tilted-reel-wrapper { height: 400px; }
+}
+@media (max-width: 640px) {
+  .svp-hero-tilted { padding-top: 76px; }
+  .svp-hero-tilted h1 { font-size: 38px; }
+  .svp-hero-tilted .lead { font-size: 15px; }
+  .svp-hero-tilted .sv-tilted-reel-wrapper { height: 320px; margin: 16px 0; }
+  .svp-hero-tilted .cta-row .btn { width: 100%; }
+  .svp-hero-tilted .scroll-price { flex-direction: column; gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .svp-hero-tilted .tgh-tile {
+    animation-play-state: paused !important;
+  }
+}
+</style>
+
+<section class="svp-hero-tilted" id="svpHeroSection">
+  <div class="grad-radial"></div>
+
+  <div class="hero-top">
+    <span class="brandline">
+      <span>Smartvard</span>
+      <span class="dot"></span>
+      <span>by 178 Smartcare</span>
+    </span>
+
+    <h1>
+      Automated Laundry.<br>
+      <span class="aura-text">Singapore Homes.</span>
+    </h1>
+
+    <div class="tag">The smart way to dry, in Singapore.</div>
+
+    <p class="lead">
+      Ceiling drying racks that dry clothes indoors, rain or shine, with 6 fans, 6 heaters at 60&deg;C, IonHalo with DustHalo and Smart App with Voice Command.
+    </p>
+  </div>
+
+  <div class="sv-tilted-reel-wrapper" id="svTiltedReel">
+    <div class="sv-tilted-stage" id="svTiltedStage" aria-hidden="true"></div>
+
+    <div class="tgh-card-tooltip" id="tghCardTooltip">
+      <span class="tt-dot"></span>
+      <span class="tt-title" id="ttTitle">Smartvard Helios</span>
+      <span class="tt-badge" id="ttBadge">50kg Capacity &middot; Double-Scissor</span>
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <div class="cta-row">
+      <a class="btn btn-blue btn-aura" href="https://178smartcare.sg/shop">
+        <span>Shop the range</span>
+        <span class="chev">&rsaquo;</span>
+      </a>
+
+      <a class="btn btn-outline" href="https://178smartcare.sg/free-on-site-measurement">
+        <span>Free on-site measurement</span>
+        <span class="chev">&rsaquo;</span>
+      </a>
+
+      <a class="btn btn-ghost" href="https://wa.me/6588183211?text=Hi%20178%20Smartcare,%20I%20would%20like%20to%20enquire%20about%20the%20Smartvard%20Automated%20Laundry%20System" target="_blank" rel="noopener">
+        <span>WhatsApp Specialist</span>
+        <span class="chev">&rsaquo;</span>
+      </a>
+    </div>
+
+    <div class="scroll-price">
+      <span>Free delivery</span>
+      <span>&middot;</span>
+      <span>Ready to install in 7 days</span>
+      <span>&middot;</span>
+      <span>Up to 5-Year Comprehensive Warranty</span>
+      <span>&middot;</span>
+      <span>Island-wide</span>
+    </div>
+  </div>
+</section>
+
+<script>
+(function() {
+  const CLIENT_IMAGES = [
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/06/gray-matte-001-1-scaled.png",
+      title: "Smartvard Helios",
+      badge: "50kg Capacity · Double-Scissor",
+      alt: "Smartvard Helios Flagship Smart Laundry System - Space Gray"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/06/white-matte-007-scaled.png",
+      title: "Smartvard Helios",
+      badge: "6 Fans & 6 PTC Heaters",
+      alt: "Smartvard Helios Flagship Smart Laundry System - Pearl White"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/HexaGale-Matte-Black-scaled.png",
+      title: "Smartvard HexaGale",
+      badge: "40kg Capacity · 8m/s Wind",
+      alt: "Smartvard HexaGale Matte Black Automated Clothes Drying System"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/X6RO-BlackWhite.png",
+      title: "Smartvard X6 Pro Duo",
+      badge: "Dual Scissor · Obstacle Auto-Stop",
+      alt: "Smartvard X6 Pro Smart Laundry Drying System Duo"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/x6-Black-1920-by-1080.png",
+      title: "Smartvard X6 Series",
+      badge: "9cm Ultra-Slim Ceiling Fit",
+      alt: "Smartvard X6 Series Automated Drying System"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/6-fan-3-shot-scaled.png",
+      title: "6-Fan 3-Shot Tech",
+      badge: "8 m/s Turbo Wind Velocity",
+      alt: "Smartvard 6-Fan 3-Shot Convection Airflow Technology"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/heater2189-scaled.png",
+      title: "60°C PTC Heaters",
+      badge: "Rain or Shine Fast Drying",
+      alt: "Smartvard 60C PTC Fast Heating Elements"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/ion-halo-scaled.png",
+      title: "IonHalo & DustHalo",
+      badge: "99.9% Mite & Bacteria Removal",
+      alt: "Smartvard IonHalo Plasma Sanitization Technology"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/app-and-remote-smartvard-scaled.png",
+      title: "Smart App & Voice",
+      badge: "Tuya / Siri / Wireless Remote",
+      alt: "Smartvard Smart App and Voice Control Ecosystem"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/white001-scaled.png",
+      title: "Smartvard Extended",
+      badge: "2.4m Telescopic Quilt Poles",
+      alt: "Smartvard Extended Pearl White Ceiling Rack"
+    },
+    {
+      src: "https://178smartcare.sg/wp-content/uploads/2026/10/gray003001-scaled.png",
+      title: "Smartvard Extended",
+      badge: "Heavy Quilt & Blanket Bars",
+      alt: "Smartvard Extended Space Gray Ceiling Rack"
+    }
+  ];
+
+  const SLICES = 16;
+  const CAMERA = 1.6;
+  const MAX_WIDTH = 75;
+  const ASPECT_RATIO = 16 / 9;
+  const GAP = 8;
+  const AXIS = 50;
+  const FADE = 12;
+  const SPEED = 4.5;
+  const CURVE = 75;
+  const TILE_HEIGHT = 65;
+
+  const container = document.getElementById("svTiltedReel");
+  const stage = document.getElementById("svTiltedStage");
+  const tooltip = document.getElementById("tghCardTooltip");
+  const ttTitle = document.getElementById("ttTitle");
+  const ttBadge = document.getElementById("ttBadge");
+
+  if (!container || !stage) return;
+
+  const dynamicStyle = document.createElement("style");
+  document.head.appendChild(dynamicStyle);
+
+  CLIENT_IMAGES.forEach(item => {
+    const im = new Image();
+    im.src = item.src;
+  });
+
+  function arc(bendRad) {
+    return (CAMERA - 1 + Math.cos(bendRad)) / (2 * CAMERA * Math.sin(bendRad));
+  }
+
+  function measure(width, height) {
+    const bend = (Math.min(85, Math.max(5, CURVE)) * Math.PI) / 180;
+    const h = Math.min((TILE_HEIGHT / 100) * height, ((MAX_WIDTH / 100) * width) / ASPECT_RATIO);
+    const radius = width * arc(bend);
+    if (!(h > 0) || !(radius > 0)) return { columns: 2, sweep: 0, unit: 0, limit: 0, radius: 0, h: 0 };
+    const deg = (rad) => (rad * 180) / Math.PI;
+    const unit = deg(h / radius);
+    const pitch = (ASPECT_RATIO + GAP / 100) * unit;
+    const limit = deg(bend) + (ASPECT_RATIO * unit) / 2;
+    const columns = Math.min(60, Math.max(2, Math.ceil((2 * limit) / pitch)));
+    const round = (n) => +n.toFixed(4);
+    const sweep = round((columns * pitch) / 2);
+    return { columns, sweep, unit: round(unit), limit: round(Math.min(sweep, limit)), radius: round(radius), h: round(h), bend };
+  }
+
+  const tileShown = {};
+  function turn(degAngle, r) {
+    return `translateZ(${r}px) rotateY(${degAngle.toFixed(4)}deg) translateZ(-${r}px)`;
+  }
+
+  function render() {
+    const rect = container.getBoundingClientRect();
+    const width = rect.width;
+    const height = rect.height;
+    if (width <= 0 || height <= 0) return;
+
+    const layout = measure(width, height);
+    const { columns, sweep, unit, limit, radius, h } = layout;
+    const share = ASPECT_RATIO / SLICES;
+    const duration = columns * SPEED;
+    const rCamera = radius * CAMERA;
+    const mask = `linear-gradient(90deg, transparent, #000 ${FADE}%, #000 ${100 - FADE}%, transparent)`;
+
+    stage.style.perspective = `${rCamera.toFixed(2)}px`;
+    stage.style.perspectiveOrigin = `50% ${AXIS}%`;
+    stage.style.maskImage = mask;
+    stage.style.webkitMaskImage = mask;
+
+    const hide = +(((sweep - limit) / (2 * sweep || 1)) * 100).toFixed(4);
+
+    dynamicStyle.textContent = `
+      @keyframes svTghOrbitLarge {
+        from { transform: ${turn(-sweep, radius)}; }
+        to   { transform: ${turn(sweep, radius)}; }
+        0%, ${hide}%, ${100 - hide}%, 100% { visibility: hidden; }
+        ${hide + 0.001}%, ${100 - hide - 0.001}% { visibility: visible; }
+      }
+    `;
+
+    stage.innerHTML = "";
+
+    for (let t = 0; t < columns; t++) {
+      const first = columns - 1 - t;
+      if (tileShown[t] === undefined) tileShown[t] = first;
+      const imgIdx = (tileShown[t] % CLIENT_IMAGES.length + CLIENT_IMAGES.length) % CLIENT_IMAGES.length;
+      const prod = CLIENT_IMAGES[imgIdx];
+
+      const tileEl = document.createElement("div");
+      tileEl.className = "tgh-tile";
+      const tileWidth = ASPECT_RATIO * h;
+      const tileLeft = (width / 2) - (tileWidth / 2);
+      const tileTop = ((AXIS / 100) * height) - (h / 2);
+
+      tileEl.style.left = `${tileLeft.toFixed(2)}px`;
+      tileEl.style.top = `${tileTop.toFixed(2)}px`;
+      tileEl.style.width = `${tileWidth.toFixed(2)}px`;
+      tileEl.style.height = `${h.toFixed(2)}px`;
+      tileEl.style.animation = `svTghOrbitLarge ${duration}s linear ${-t * SPEED}s infinite`;
+
+      tileEl.addEventListener("animationiteration", (e) => {
+        const lap = Math.round(e.elapsedTime / duration);
+        const next = lap * columns + first;
+        tileShown[t] = next;
+        const up = CLIENT_IMAGES[(next % CLIENT_IMAGES.length + CLIENT_IMAGES.length) % CLIENT_IMAGES.length];
+        tileEl.querySelectorAll("img").forEach(im => {
+          if (im.src !== up.src) { im.src = up.src; im.alt = up.alt; }
+        });
+        tileEl.dataset.title = up.title;
+        tileEl.dataset.badge = up.badge;
+      });
+
+      tileEl.dataset.title = prod.title;
+      tileEl.dataset.badge = prod.badge;
+
+      tileEl.addEventListener("mouseenter", () => {
+        if (tooltip && ttTitle && ttBadge) {
+          ttTitle.textContent = tileEl.dataset.title || prod.title;
+          ttBadge.textContent = tileEl.dataset.badge || prod.badge;
+          tooltip.classList.add("active");
+        }
+      });
+      tileEl.addEventListener("mouseleave", () => {
+        if (tooltip) tooltip.classList.remove("active");
+      });
+
+      for (let k = 0; k < SLICES; k++) {
+        const strip = document.createElement("div");
+        strip.className = `tgh-strip ${k === 0 ? "strip-first" : ""} ${k === SLICES - 1 ? "strip-last" : ""}`;
+        const stripLeft = ((ASPECT_RATIO - share) / 2) * h;
+        const stripWidth = (k === SLICES - 1) ? (share * h) : (share * h + 1);
+        const stripAngle = (ASPECT_RATIO / 2 - (k + 0.5) * share) * unit;
+
+        strip.style.left = `${stripLeft.toFixed(2)}px`;
+        strip.style.width = `${stripWidth.toFixed(2)}px`;
+        strip.style.height = `${h.toFixed(2)}px`;
+        strip.style.transform = turn(stripAngle, radius);
+
+        const img = document.createElement("img");
+        img.src = prod.src;
+        img.alt = (k === 0) ? prod.alt : "";
+        img.draggable = false;
+        img.style.left = `${(-k * share * h).toFixed(2)}px`;
+        img.style.width = `${(ASPECT_RATIO * h).toFixed(2)}px`;
+        img.style.height = `${h.toFixed(2)}px`;
+
+        strip.appendChild(img);
+        tileEl.appendChild(strip);
+      }
+
+      stage.appendChild(tileEl);
+    }
+
+    stage.style.opacity = "1";
+  }
+
+  let resizeTimer = null;
+  const ro = new ResizeObserver(() => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(render, 50);
+  });
+  ro.observe(container);
+  render();
+})();
+</script>

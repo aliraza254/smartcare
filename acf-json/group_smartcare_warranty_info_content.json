@@ -1,0 +1,369 @@
+{
+    "key": "group_smartcare_warranty_info_content",
+    "title": "Warranty Information Page Content",
+    "fields": [
+        {
+            "key": "field_tab_war_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_war_hero_eyebrow",
+            "label": "Eyebrow",
+            "name": "war_hero_eyebrow",
+            "type": "text",
+            "default_value": "Warranty"
+        },
+        {
+            "key": "field_war_hero_heading",
+            "label": "Heading (H1)",
+            "name": "war_hero_heading",
+            "type": "text",
+            "default_value": "Built to last, <span class=\"aura-text\">backed by warranty</span>",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;backed by warranty&lt;/span&gt;"
+        },
+        {
+            "key": "field_war_hero_lead",
+            "label": "Lead Description",
+            "name": "war_hero_lead",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "Every Smartvard automated laundry system is covered by a component-based local warranty, with up to 5 years on the motor and a free first year of on-site service for manufacturing defects."
+        },
+        {
+            "key": "field_war_hero_buttons",
+            "label": "Hero Action Buttons",
+            "name": "war_hero_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_warhb_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_warhb_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_war_cov",
+            "label": "2. Coverage Tables",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_war_cov_eyebrow",
+            "label": "Coverage Eyebrow",
+            "name": "war_cov_eyebrow",
+            "type": "text",
+            "default_value": "Coverage"
+        },
+        {
+            "key": "field_war_cov_heading",
+            "label": "Coverage Heading (H2)",
+            "name": "war_cov_heading",
+            "type": "text",
+            "default_value": "What your warranty covers"
+        },
+        {
+            "key": "field_war_cov_sub",
+            "label": "Coverage Subtitle",
+            "name": "war_cov_sub",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "Warranty starts from your delivery or installation date. Coverage is by component, as below."
+        },
+        {
+            "key": "field_war_ext_title",
+            "label": "Extended Tiers Card Title",
+            "name": "war_ext_title",
+            "type": "text",
+            "instructions": "E.g. Extended Warranty Tiers"
+        },
+        {
+            "key": "field_war_ext_subtitle",
+            "label": "Extended Tiers Card Subtitle",
+            "name": "war_ext_subtitle",
+            "type": "text",
+            "instructions": "E.g. Optional expanded coverage options"
+        },
+        {
+            "key": "field_war_ext_tiers",
+            "label": "Extended Warranty Tiers Rows",
+            "name": "war_ext_tiers",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Warranty Tier",
+            "sub_fields": [
+                {
+                    "key": "field_war_ext_tier_name",
+                    "label": "Tier Name",
+                    "name": "tier_name",
+                    "type": "text",
+                    "instructions": "E.g. Tier 1 Extended Warranty"
+                },
+                {
+                    "key": "field_war_ext_parts",
+                    "label": "Parts Coverage",
+                    "name": "parts_coverage",
+                    "type": "text",
+                    "instructions": "E.g. Parts: 3 Years"
+                },
+                {
+                    "key": "field_war_ext_motor",
+                    "label": "Motor Coverage",
+                    "name": "motor_coverage",
+                    "type": "text",
+                    "instructions": "E.g. Motor: 5 Years"
+                },
+                {
+                    "key": "field_war_ext_motor_hi",
+                    "label": "Highlight Motor (Dark Bold)",
+                    "name": "motor_highlight",
+                    "type": "true_false",
+                    "default_value": 1,
+                    "ui": 1
+                }
+            ]
+        },
+        {
+            "key": "field_war_cov_cards",
+            "label": "Model Coverage Cards",
+            "name": "war_cov_cards",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Coverage Table Card",
+            "sub_fields": [
+                {
+                    "key": "field_wcc_title",
+                    "label": "Card Models Title",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "E.g. X7 Basic, X5 Advance, X6 Pro, X7 Premium"
+                },
+                {
+                    "key": "field_wcc_sub",
+                    "label": "Card Subtitle",
+                    "name": "subtitle",
+                    "type": "text",
+                    "instructions": "E.g. Component-based local warranty"
+                },
+                {
+                    "key": "field_wcc_rows",
+                    "label": "Table Rows",
+                    "name": "rows",
+                    "type": "repeater",
+                    "layout": "table",
+                    "button_label": "Add Row",
+                    "sub_fields": [
+                        {
+                            "key": "field_wccr_comp",
+                            "label": "Component",
+                            "name": "component",
+                            "type": "text",
+                            "instructions": "E.g. DC / AC motor, UV light, Heating element"
+                        },
+                        {
+                            "key": "field_wccr_dur",
+                            "label": "Duration",
+                            "name": "duration",
+                            "type": "text",
+                            "instructions": "E.g. 5 years, 2 years"
+                        },
+                        {
+                            "key": "field_wccr_cls",
+                            "label": "Highlight Style",
+                            "name": "highlight_class",
+                            "type": "select",
+                            "choices": {
+                                "yr5": "Bold Dark (yr5)",
+                                "yr2": "Muted Grey (yr2)"
+                            },
+                            "default_value": "yr2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_war_cov_note",
+            "label": "Coverage Callout Note",
+            "name": "war_cov_note",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "<strong>Free first-year on-site warranty</strong> covers manufacturing defects. After the first year, the cost of evaluation, transport and labour, if any, is borne by the customer. The new Helios and HexaGale carry the same component-based warranty structure, please refer to your warranty documentation for details."
+        },
+        {
+            "key": "field_tab_war_points",
+            "label": "3. Exclusions & Important Points",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_war_points_blocks",
+            "label": "Points Blocks",
+            "name": "war_points_blocks",
+            "type": "repeater",
+            "layout": "block",
+            "button_label": "Add Points Block",
+            "sub_fields": [
+                {
+                    "key": "field_wpb_title",
+                    "label": "Block Heading (H3)",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "E.g. What is not covered, Important"
+                },
+                {
+                    "key": "field_wpb_items",
+                    "label": "Bullet Items",
+                    "name": "items",
+                    "type": "repeater",
+                    "layout": "table",
+                    "button_label": "Add Bullet Point",
+                    "sub_fields": [
+                        {
+                            "key": "field_wpbi_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "textarea",
+                            "rows": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "key": "field_war_points_disclaimer",
+            "label": "Bottom Disclaimer Text",
+            "name": "war_points_disclaimer",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "This is a summary for your convenience. The full warranty terms supplied with your product apply. Please confirm the latest terms with our team before relying on them."
+        },
+        {
+            "key": "field_tab_war_cta",
+            "label": "4. Final CTA",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_war_cta_heading",
+            "label": "CTA Heading (H2)",
+            "name": "war_cta_heading",
+            "type": "text",
+            "default_value": "Register your <span class=\"aura-text\">warranty</span> online",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;warranty&lt;/span&gt;"
+        },
+        {
+            "key": "field_war_cta_sub",
+            "label": "CTA Subtitle",
+            "name": "war_cta_sub",
+            "type": "textarea",
+            "rows": 2,
+            "default_value": "Activate your coverage in minutes. Have your order details and installation date ready."
+        },
+        {
+            "key": "field_war_cta_buttons",
+            "label": "CTA Buttons",
+            "name": "war_cta_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_warcb_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_warcb_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_war_seo",
+            "label": "5. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_custom_war_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_war_schema",
+            "type": "textarea",
+            "rows": 6,
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; overrides here if needed."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-warranty.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-warranty.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "warranty"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Smartcare Warranty Information Page Content",
+    "show_in_rest": 0,
+    "modified": 1793884800
+}

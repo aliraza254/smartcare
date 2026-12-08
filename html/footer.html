@@ -1,0 +1,157 @@
+<style>
+.svf,.svf *{box-sizing:border-box;margin:0;padding:0}
+.svf{
+  --blk:#0a0a0a; --line:#262626; --ash:#9aa0a6; --mut:#b9b9b9;
+  --glass-brd:rgba(255,255,255,.12);
+  background:linear-gradient(180deg,#0c0c0e,#070708);color:#e9e9e9;
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.svf a{text-decoration:none;color:inherit;transition:color .2s}
+.svf a:hover{color:#fff}
+.svf .wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+
+/* contact strip (glass) */
+.svf-contact{border-bottom:1px solid var(--line)}
+.svf-contact .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:22px}
+.svf-cline{display:flex;align-items:center;gap:13px;padding:14px 16px;border-radius:14px;
+  background:rgba(255,255,255,.04);border:1px solid var(--glass-brd);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .2s}
+.svf-cline:hover{background:rgba(255,255,255,.08)}
+.svf-cline svg{width:22px;height:22px;flex:0 0 auto;color:#fff}
+.svf-cline small{display:block;color:var(--ash);font-size:11.5px;text-transform:uppercase;letter-spacing:.1em}
+.svf-cline b{font-size:14.5px;font-weight:600;color:#fff}
+
+/* main columns */
+.svf-main{padding:54px 0 40px}
+.svf-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1fr;gap:34px}
+.svf-brand img{height:44px;width:auto;margin-bottom:16px;filter:brightness(0) invert(1) drop-shadow(0 1px 2px rgba(0,0,0,.4))}
+.svf-brand p{color:var(--mut);font-size:14px;max-width:30ch;margin-bottom:18px;line-height:1.6}
+.svf-social{display:flex;gap:10px}
+.svf-social a{width:38px;height:38px;border:1px solid var(--glass-brd);border-radius:10px;background:rgba(255,255,255,.04);display:flex;align-items:center;justify-content:center;transition:background .2s,transform .2s}
+.svf-social a:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.svf-social svg{width:18px;height:18px;color:#e9e9e9}
+.svf-col h4{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#fff;margin-bottom:16px;font-weight:700}
+.svf-col ul{list-style:none}
+.svf-col li{margin-bottom:11px}
+.svf-col a{color:var(--mut);font-size:14px}
+.svf-col a .nw{font-size:9.5px;font-weight:800;letter-spacing:.06em;background:#fff;color:#0a0a0a;border-radius:999px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+
+/* bottom */
+.svf-bottom{border-top:1px solid var(--line)}
+.svf-bottom .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:20px 22px}
+.svf-bottom p{color:var(--ash);font-size:13px}
+.svf-bottom nav{display:flex;flex-wrap:wrap;gap:18px}
+.svf-bottom nav a{color:var(--ash);font-size:13px}
+
+@media(max-width:900px){
+  .svf-grid{grid-template-columns:1fr 1fr}
+  .svf-brand{grid-column:1 / -1}
+  .svf-contact .wrap{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .svf-bottom .wrap{flex-direction:column;align-items:flex-start}
+}
+</style>
+
+<footer class="svf">
+
+  <!-- Contact strip -->
+  <div class="svf-contact">
+    <div class="wrap">
+      <a class="svf-cline" href="tel:+6588183211">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span><small>Call / WhatsApp</small><b>+65 8818 3211</b></span>
+      </a>
+      <a class="svf-cline" href="mailto:info@178smartcare.sg">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        <span><small>Email</small><b>info@178smartcare.sg</b></span>
+      </a>
+      <a class="svf-cline" href="https://maps.app.goo.gl/tGn4ofnbm468pooX7" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span><small>Showroom</small><b> Premier @ Kaki Bukit 8 Ave 4, #07-32, S415875</b></span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Main columns -->
+  <div class="svf-main">
+    <div class="wrap">
+      <div class="svf-grid">
+
+        <div class="svf-brand">
+          <img src="https://178smartcare.sg/wp-content/uploads/2024/10/178c-e1729931627667.webp" alt="178 Smartcare Smartvard logo" height="44">
+          <p>Smartvard automated laundry systems by 178 Smartcare, Singapore's smart way to dry laundry indoors, rain or shine.</p>
+          <div class="svf-social">
+            <a href="https://www.facebook.com/178Smartcare" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+            <a href="https://www.instagram.com/178smartcare/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="https://www.tiktok.com/@178smartcare" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8.2a5.6 5.6 0 0 0 3.3 1.07V6.6a3.2 3.2 0 0 1-3.3-3.1H13.3v10.9a2.3 2.3 0 1 1-2.3-2.3c.2 0 .4 0 .6.07V9.5a5 5 0 1 0 4.4 5V8.2z"/></svg></a>
+            <a href="https://www.youtube.com/@178smartcare" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.77-1.77C19.34 5.1 12 5.1 12 5.1s-7.34 0-8.83.43A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.77 1.77c1.49.43 8.83.43 8.83.43s7.34 0 8.83-.43a2.5 2.5 0 0 0 1.77-1.77C23 15.2 23 12 23 12zM9.75 15.02V8.98L15.5 12z"/></svg></a>
+            <a href="https://wa.me/6588183211" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2z"/></svg></a>
+          </div>
+        </div>
+
+        
+        <div class="svf-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="https://178smartcare.sg/product/helios/">Helios<span class="nw">NEW</span></a></li>
+            <li><a href="https://178smartcare.sg/product/hexagale/">HexaGale<span class="nw">NEW</span></a></li>
+           
+            <li><a href="https://178smartcare.sg/product/x7-premium/">X7 Premium</a></li>
+            <li><a href="https://178smartcare.sg/product/x6-pro/">X6 Pro</a></li>
+            <li><a href="https://178smartcare.sg/product/x5-advance/">X5 Advance</a></li>
+            <li><a href="https://178smartcare.sg/product/x7-basic/">X7 Basic</a></li>
+          </ul>
+        </div>
+
+        <div class="svf-col">
+          <h4>General</h4>
+          <ul>
+            <li><a href="https://178smartcare.sg/get-in-touch-with-us/">Contact Us</a></li>
+            <li><a href="https://178smartcare.sg/faqs/">FAQs</a></li>
+            <li><a href="https://178smartcare.sg/delivery-installation/">Delivery Policy</a></li>
+            
+          </ul>
+        </div>
+
+        <div class="svf-col">
+          <h4>Smartvard</h4>
+          <ul>
+            <li><a href="https://178smartcare.sg/group-buy-deal/">Group Buy</a></li>
+            <li><a href="https://178smartcare.sg/free-on-site-measurement/">Free Measurement</a></li>
+            <li><a href="https://178smartcare.sg/articles/">Articles</a></li>
+            <li><a href="https://178smartcare.sg/smartvard-vs-other-brands/">Vs Other Brands</a></li>
+          </ul>
+        </div>
+
+        <div class="svf-col">
+          <h4>Info</h4>
+          <ul>
+            <li><a href="https://178smartcare.sg/our-technology/">Our Technology</a></li>
+            <li><a href="https://178smartcare.sg/our-story/">Our Story</a></li>
+            <li><a href="https://178smartcare.sg/comparison/">Comparison</a></li>
+            <li><a href="https://178smartcare.sg/warranty-registration/">Warranty Registration</a></li>
+            <li><a href="https://178smartcare.sg/warranty/">Warranty</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="svf-bottom">
+    <div class="wrap">
+      <p>&copy; <span id="svfYear">2026</span> 178 Smartcare Singapore. All rights reserved. Smartvard&trade; automated laundry systems.</p>
+      <nav>
+        <a href="https://178smartcare.sg/privacy-policy/">Privacy</a>
+        <a href="https://178smartcare.sg/terms-conditions/">Terms</a>
+        <a href="https://178smartcare.sg/refund_returns/">Refunds</a>
+      </nav>
+    </div>
+  </div>
+
+</footer>
+
+<script>(function(){var y=document.getElementById('svfYear');if(y)y.textContent=new Date().getFullYear();})();</script>

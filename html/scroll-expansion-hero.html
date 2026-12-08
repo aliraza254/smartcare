@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smartvard X6 Pro — Scroll Expansion Product Showcase</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Inter & SF Pro style typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              cyan: '#06b6d4',
+              blue: '#2563eb',
+              purple: '#a855f7',
+              pink: '#ec4899',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       SMARTCARE MODERN LUXURY RESET & TOKENS
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --blk: #000000;
+      --pg: #050508;
+      --pg-card: #0b0c13;
+      --wht: #f8fafc;
+      --grey: #94a3b8;
+      --ash: #64748b;
+      --line: rgba(255, 255, 255, 0.08);
+      --line-bright: rgba(255, 255, 255, 0.16);
+      --cyan: #06b6d4;
+      --purple: #a855f7;
+      --pink: #ec4899;
+    }
+
+    html, body {
+      overflow-x: clip;
+    }
+
+    body {
+      background-color: var(--blk);
+      color: var(--wht);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Roboto, sans-serif;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* ==========================================================================
+       BOTTOM-RIGHT FLOATING SETTINGS ICON & POPOVER MENU
+       ========================================================================== */
+    .settings-dock {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .settings-toggle-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(15, 17, 26, 0.85);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.65);
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .settings-toggle-btn:hover {
+      background: rgba(30, 34, 52, 0.95);
+      border-color: rgba(6, 182, 212, 0.5);
+      color: #ffffff;
+      transform: scale(1.06);
+    }
+
+    .settings-toggle-btn.open svg {
+      transform: rotate(60deg);
+      color: #38bdf8;
+    }
+
+    .settings-toggle-btn svg {
+      transition: transform 0.3s ease, color 0.2s ease;
+    }
+
+    .settings-popover {
+      width: 248px;
+      padding: 14px;
+      background: rgba(11, 12, 19, 0.92);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      opacity: 0;
+      transform: translateY(10px) scale(0.95);
+      pointer-events: none;
+      transform-origin: bottom right;
+      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .settings-popover.open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    .settings-section-label {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #64748b;
+      margin-bottom: 6px;
+    }
+
+    .settings-mode-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .preview-btn {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 8px;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border: 1px solid transparent;
+      user-select: none;
+    }
+
+    .preview-btn.active {
+      background: #ffffff;
+      color: #000000;
+      box-shadow: 0 2px 10px rgba(255, 255, 255, 0.2);
+    }
+
+    .preview-btn.inactive {
+      background: rgba(255, 255, 255, 0.06);
+      color: #cbd5e1;
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+
+    .preview-btn.inactive:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+
+    .scrub-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .scrub-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .scrub-slider {
+      width: 100%;
+      height: 4px;
+      -webkit-appearance: none;
+      appearance: none;
+      background: rgba(255, 255, 255, 0.18);
+      border-radius: 4px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .scrub-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 8px rgba(6, 182, 212, 0.8);
+      cursor: pointer;
+    }
+
+    /* ==========================================================================
+       SCROLL EXPANSION HERO STAGE (CLEAN & MODERN FIRST LOOK)
+       ========================================================================== */
+    .scroll-expand-section {
+      position: relative;
+      width: 100%;
+      min-height: 100dvh;
+      overflow-x: clip;
+    }
+
+    .hero-stage {
+      position: relative;
+      width: 100%;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* Fullscreen Background Layer */
+    .hero-bg-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      will-change: opacity, transform;
+      transition: opacity 0.1s linear;
+    }
+
+    .hero-bg-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      filter: brightness(0.6) saturate(0.95);
+    }
+
+    .hero-bg-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at center, rgba(6, 182, 212, 0.10) 0%, rgba(4, 5, 10, 0.86) 72%),
+        linear-gradient(to bottom, rgba(3, 4, 8, 0.72) 0%, rgba(3, 4, 8, 0.38) 50%, rgba(3, 4, 8, 0.88) 100%);
+    }
+
+    /* Centered Expanding Media Card Wrapper (Dead Center) */
+    .media-card-wrapper {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 15;
+      will-change: width, height, transform;
+    }
+
+    .media-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 26px;
+      overflow: hidden;
+      background: #090a10;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.9), 0 0 60px rgba(6, 182, 212, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Video & Image elements */
+    .media-element {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 24px;
+      display: block;
+    }
+
+    /* Balanced dark radial scrim so centered split title is crisp & clean */
+    .media-dark-overlay {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, rgba(4, 6, 12, 0.56) 0%, rgba(4, 6, 12, 0.72) 100%);
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+      z-index: 2;
+    }
+
+    /* Split Headline Layer (Clean, high-contrast centered typography) */
+    .headline-stage {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100vw;
+      z-index: 25;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      pointer-events: none;
+      user-select: none;
+      padding: 0 20px;
+    }
+
+    .headline-word {
+      font-size: clamp(2.4rem, 5.2vw, 4.4rem);
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      line-height: 1.06;
+      color: #ffffff;
+      text-shadow: 0 8px 30px rgba(0, 0, 0, 0.95);
+      will-change: transform;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .headline-word.accent {
+      color: #f8fafc;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+
+    .headline-word.model-title {
+      background: linear-gradient(180deg, #ffffff 30%, #67e8f9 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.95));
+    }
+
+    /* Subtext cleanly positioned BELOW the card */
+    .media-subtext-container {
+      position: absolute;
+      top: calc(100% + 22px);
+      left: 50%;
+      transform: translateX(-50%);
+      width: 92vw;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      z-index: 20;
+      pointer-events: none;
+      text-align: center;
+    }
+
+    .media-date-text {
+      font-size: clamp(14px, 1.35vw, 16px);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: #e2e8f0;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.95);
+      will-change: transform, opacity;
+    }
+
+    .media-expand-hint {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: #94a3b8;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 14px;
+      border-radius: 9999px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      will-change: transform, opacity;
+    }
+
+    .media-expand-hint svg {
+      animation: bounceSmall 2s infinite ease-in-out;
+      color: #38bdf8;
+    }
+
+    @keyframes bounceSmall {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(3px); }
+    }
+
+    /* ==========================================================================
+       SEAMLESS ARCHITECTURAL BENTO REVEAL (UPGRADED PRODUCT SHOWCASE)
+       ========================================================================== */
+    .expanded-content {
+      display: none;
+      position: relative;
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 56px 24px 120px;
+      z-index: 30;
+      opacity: 0;
+      transform: translateY(30px);
+      pointer-events: none;
+    }
+
+    .expanded-content.visible {
+      display: block;
+      pointer-events: auto;
+      animation: fadeSlideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .editorial-header {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (min-width: 900px) {
+      .editorial-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .editorial-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #67e8f9;
+      margin-bottom: 10px;
+    }
+
+    .intro-highlight-cyan {
+      color: #67e8f9;
+      font-weight: 500;
+    }
+
+    .intro-highlight-purple {
+      color: #e9d5ff;
+      font-weight: 500;
+    }
+
+    .editorial-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    /* Modern Primary White Pill CTA */
+    .btn-enquire-modern {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 9999px;
+      background: #ffffff;
+      color: #050508;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(255, 255, 255, 0.14);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+    }
+
+    .btn-enquire-modern:hover {
+      transform: translateY(-2px);
+      background: #e0f2fe;
+      box-shadow: 0 12px 32px rgba(56, 189, 248, 0.28);
+    }
+
+    /* Secondary Frosted Spec Trigger */
+    .btn-specs-trigger {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 14px 24px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f8fafc;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .btn-specs-trigger:hover {
+      background: rgba(255, 255, 255, 0.11);
+      border-color: rgba(103, 232, 249, 0.45);
+      transform: translateY(-2px);
+    }
+
+    .btn-specs-trigger svg {
+      transition: transform 0.2s ease;
+    }
+
+    .btn-specs-trigger:hover svg {
+      transform: translateX(3px);
+    }
+
+    /* 4-Tile Hardware Bento Grid */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 16px;
+      margin-top: 32px;
+    }
+
+    @media (min-width: 640px) {
+      .bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .bento-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .bento-tile {
+      position: relative;
+      background: linear-gradient(180deg, rgba(16, 18, 28, 0.72) 0%, rgba(10, 11, 17, 0.88) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 22px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      overflow: hidden;
+      transition: border-color 0.28s ease, transform 0.28s ease, background 0.28s ease;
+    }
+
+    .bento-tile::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(240px circle at top right, var(--tile-glow, rgba(56, 189, 248, 0.1)), transparent 70%);
+      opacity: 0.6;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .bento-tile:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .bento-tile:hover::before {
+      opacity: 1;
+    }
+
+    .bento-tile-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .bento-eyebrow {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #64748b;
+    }
+
+    .bento-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--tile-accent, #67e8f9);
+    }
+
+    .bento-stat {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: #ffffff;
+    }
+
+    .bento-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--tile-accent, #67e8f9);
+      margin-top: 6px;
+    }
+
+    .bento-meta-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 12.5px;
+      color: #94a3b8;
+    }
+
+    .bento-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bento-meta-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--tile-accent, #67e8f9);
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       INLINE TECHNICAL SPECIFICATIONS PANEL (CATEGORIZED & ALWAYS ACCESSIBLE)
+       ========================================================================== */
+    .inline-specs-panel {
+      margin-top: 36px;
+      background: rgba(10, 12, 18, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 24px;
+      padding: 32px;
+      scroll-margin-top: 28px;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .inline-specs-panel.panel-highlight {
+      border-color: rgba(6, 182, 212, 0.55);
+      box-shadow: 0 0 0 1px rgba(6, 182, 212, 0.25), 0 18px 60px rgba(6, 182, 212, 0.16);
+    }
+
+    .inline-specs-header {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (min-width: 900px) {
+      .inline-specs-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    /* Filter tabs inside inline specs panel */
+    .specs-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .specs-tab-btn {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      color: #94a3b8;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .specs-tab-btn:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .specs-tab-btn.active {
+      background: #ffffff;
+      color: #050508;
+      border-color: #ffffff;
+    }
+
+    .specs-group {
+      margin-bottom: 24px;
+    }
+
+    .specs-group.hidden-group {
+      display: none;
+    }
+
+    .specs-group-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #64748b;
+      margin-bottom: 10px;
+    }
+
+    .specs-kv-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 8px;
+    }
+
+    @media (min-width: 600px) {
+      .specs-kv-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .specs-kv-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 13.5px;
+    }
+
+    .specs-kv-label {
+      color: #94a3b8;
+      font-weight: 500;
+    }
+
+    .specs-kv-val {
+      color: #f8fafc;
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .specs-energy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 8px;
+    }
+
+    .specs-energy-card {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .specs-energy-name {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #67e8f9;
+      margin-bottom: 4px;
+    }
+
+    .specs-energy-val {
+      font-size: 13px;
+      color: #e2e8f0;
+      font-weight: 500;
+    }
+
+    .specs-install-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .specs-install-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13px;
+      color: #e2e8f0;
+    }
+
+    .specs-install-chip.highlight {
+      background: rgba(6, 182, 212, 0.1);
+      border-color: rgba(6, 182, 212, 0.3);
+      color: #67e8f9;
+      font-weight: 600;
+    }
+
+    .specs-panel-footer {
+      margin-top: 12px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    @media (min-width: 640px) {
+      .specs-panel-footer {
+        flex-direction: row;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .settings-dock {
+        bottom: 16px;
+        right: 16px;
+      }
+      .expanded-content {
+        padding: 36px 16px 96px;
+      }
+      .inline-specs-panel {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-black text-white selection:bg-cyan-500 selection:text-white">
+
+  <!-- Bottom-Right Settings Dock (Gear Icon + Popover Controls) -->
+  <div id="settingsDock" class="settings-dock">
+    <!-- Popover Panel -->
+    <div id="settingsPopover" class="settings-popover" aria-label="Preview Settings">
+      <div>
+        <div class="settings-section-label">Media Mode</div>
+        <div class="settings-mode-grid">
+          <button id="btnModeVideo" class="preview-btn active" title="Product Video (9s–39s)">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="5 3 19 12 5 21 5 3"/>
+            </svg>
+            Video
+          </button>
+          <button id="btnModeImage" class="preview-btn inactive" title="Studio Image">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/>
+              <circle cx="9" cy="9" r="2"/>
+              <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>
+            </svg>
+            Image
+          </button>
+          <button id="btnModeYoutube" class="preview-btn inactive" title="YouTube Embed">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+            YT
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrub Slider -->
+      <div class="scrub-wrap">
+        <div class="scrub-header">
+          <label for="scrubSlider">Expansion Scrub</label>
+          <span id="scrubPercent" class="text-cyan-400 font-mono">0%</span>
+        </div>
+        <input type="range" id="scrubSlider" class="scrub-slider" min="0" max="100" value="0" step="1">
+      </div>
+
+      <!-- Quick Action: Jump to Inline Specs -->
+      <button id="btnQuickSpecs" class="preview-btn inactive w-full text-cyan-300" title="Jump to Technical Specifications">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <line x1="16" y1="13" x2="8" y2="13"></line>
+          <line x1="16" y1="17" x2="8" y2="17"></line>
+        </svg>
+        Jump to Specifications
+      </button>
+    </div>
+
+    <!-- Settings Gear Button -->
+    <button id="btnSettingsToggle" class="settings-toggle-btn" aria-label="Toggle Preview Settings" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- MAIN SCROLL EXPANSION HERO COMPONENT -->
+  <div id="scrollHeroRoot" class="scroll-expand-section">
+    
+    <!-- Hero Viewport Stage (100dvh sticky viewport) -->
+    <section class="hero-stage">
+      
+      <!-- Layer 1: Fullscreen Ambient Background (Fades out with scrollProgress) -->
+      <div id="heroBgLayer" class="hero-bg-layer">
+        <img id="heroBgImg" 
+             src="https://178smartcare.sg/wp-content/uploads/2026/10/gray003001-scaled.png" 
+             alt="Smartvard Luxury Living Space Background" 
+             class="hero-bg-img"
+             loading="eager"
+             onerror="this.src='https://placehold.co/1920x1080/0a0a0c/ffffff?text=Smartvard+Atmosphere'">
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <!-- Layer 2: Expanding Central Media Card (Clean, No Badge, Centered) -->
+      <div id="mediaCard" class="media-card-wrapper">
+        
+        <!-- Inner clipped visual box -->
+        <div class="media-card-inner">
+          <!-- Mode A: HTML5 MP4 Video (Paused until expansion starts, plays 9s to 39s) -->
+          <div id="videoContainer" class="w-full h-full relative">
+            <video id="heroVideo" 
+                   src="https://178smartcare.sg/wp-content/uploads/2026/10/final-Helios-video.mp4" 
+                   poster="https://178smartcare.sg/wp-content/uploads/2026/10/x6-Black-1920-by-1080.png" 
+                   muted 
+                   playsinline 
+                   preload="auto" 
+                   class="media-element">
+            </video>
+            <div id="videoOverlay" class="media-dark-overlay" style="opacity: 0.56;"></div>
+          </div>
+
+          <!-- Mode B: High-Res Studio Image -->
+          <div id="imageContainer" class="w-full h-full relative hidden">
+            <img id="heroImage" 
+                 src="https://178smartcare.sg/wp-content/uploads/2026/10/x6-Black-1920-by-1080.png" 
+                 alt="Smartvard X6 Pro Automated Laundry System" 
+                 class="media-element"
+                 onerror="this.src='https://placehold.co/1280x720/0b0c13/ffffff?text=Smartvard+X6+Pro'">
+            <div id="imageOverlay" class="media-dark-overlay" style="opacity: 0.56;"></div>
+          </div>
+
+          <!-- Mode C: YouTube Embed -->
+          <div id="youtubeContainer" class="w-full h-full relative hidden">
+            <iframe id="heroYoutube"
+                    class="w-full h-full rounded-2xl pointer-events-none"
+                    src="about:blank"
+                    data-src="https://www.youtube.com/embed/odlSIB2iqNw?autoplay=1&mute=1&loop=1&controls=0&showinfo=0&rel=0&disablekb=1&modestbranding=1&start=9&end=39&playlist=odlSIB2iqNw"
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+            </iframe>
+            <div id="youtubeOverlay" class="media-dark-overlay" style="opacity: 0.4;"></div>
+          </div>
+        </div>
+
+        <!-- Centered Split Headline (Slides off left/right on scroll) -->
+        <div id="headlineStage" class="headline-stage">
+          <h2 id="headlineFirstWord" class="headline-word accent">Meet</h2>
+          <h2 id="headlineRest" class="headline-word model-title">X6 Pro</h2>
+        </div>
+
+        <!-- Subtext cleanly positioned BELOW the card -->
+        <div class="media-subtext-container">
+          <p id="mediaDate" class="media-date-text">Maximum power, single-scissor strength.</p>
+          <p id="mediaExpandHint" class="media-expand-hint">
+            <span>Scroll to expand</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ==========================================================================
+         CONTENT REVEALED ONCE EXPANSION COMPLETES
+         Architectural 4-Tile Hardware Bento Showcase (Not a look-alike card)
+         ========================================================================== -->
+    <section id="expandedContent" class="expanded-content">
+
+      <!-- Clean Borderless Editorial Header + Actions -->
+      <div class="editorial-header">
+        <div class="max-w-2xl">
+          <div class="editorial-eyebrow">SMARTVARD &middot; X6 PRO</div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Maximum power, single-scissor strength.
+          </h2>
+          <p class="text-neutral-300 text-sm sm:text-base mt-3 leading-relaxed">
+            Your smarter laundry solution.
+            <span class="intro-highlight-cyan">Designed to bring convenience and efficiency to your daily routine,</span>
+            <span class="intro-highlight-purple">it helps simplify laundry care while making the most of your space.</span>
+            Experience a smarter way to manage your laundry at home.
+          </p>
+        </div>
+
+        <div class="editorial-actions">
+          <a href="https://wa.me/6588183211?text=Hi%20178%20Smartcare%2C%20I%20am%20interested%20in%20the%20Smartvard%20X6%20Pro!" 
+             target="_blank" 
+             rel="noopener" 
+             class="btn-enquire-modern">
+            <span>Enquire Now</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+
+          <button id="btnScrollToSpecs" class="btn-specs-trigger">
+            <span>View Detailed Specifications</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="text-cyan-400">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- 4-Tile Hardware Bento Grid (All 9 Specs Cleanly Organized with Purpose-Built Icons) -->
+      <div class="bento-grid">
+
+        <!-- Tile 1: Lifting & Frame -->
+        <div class="bento-tile" style="--tile-accent: #38bdf8; --tile-glow: rgba(56, 189, 248, 0.14);">
+          <div>
+            <div class="bento-tile-head">
+              <span class="bento-eyebrow">Structure &amp; Load</span>
+              <div class="bento-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18"/><path d="M5 8l7-5 7 5"/><path d="M5 16l7 5 7-5"/>
+                </svg>
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="bento-stat">35 kg</div>
+              <div class="bento-title">Single Scissor Frame</div>
+            </div>
+          </div>
+          <div class="bento-meta-list">
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>35kg lifting capacity</span></div>
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>4 Extendable Poles (9 Bars)</span></div>
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>10 Inbuilt Clips</span></div>
+          </div>
+        </div>
+
+        <!-- Tile 2: Drying System -->
+        <div class="bento-tile" style="--tile-accent: #f8fafc; --tile-glow: rgba(255, 255, 255, 0.08);">
+          <div>
+            <div class="bento-tile-head">
+              <span class="bento-eyebrow">Thermal Drying</span>
+              <div class="bento-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/>
+                </svg>
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="bento-stat">50&deg;C</div>
+              <div class="bento-title">2 Fans &middot; 2 Heaters</div>
+            </div>
+          </div>
+          <div class="bento-meta-list">
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>400W &times; 2 PTC thermal heaters</span></div>
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>20W &times; 2 fans (6 m/s airflow)</span></div>
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>Gentle fabric-safe indoor dry</span></div>
+          </div>
+        </div>
+
+        <!-- Tile 3: Disinfection & Air Care -->
+        <div class="bento-tile" style="--tile-accent: #c084fc; --tile-glow: rgba(192, 132, 252, 0.14);">
+          <div>
+            <div class="bento-tile-head">
+              <span class="bento-eyebrow">Air &amp; Hygiene</span>
+              <div class="bento-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="bento-stat">UV + Ion</div>
+              <div class="bento-title">UV Light &middot; IonHalo</div>
+            </div>
+          </div>
+          <div class="bento-meta-list">
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>UV Light active disinfection</span></div>
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>Dual IonHalo (1W &times; 2) air care</span></div>
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>Neutralizes musty indoor odors</span></div>
+          </div>
+        </div>
+
+        <!-- Tile 4: Lighting & Control -->
+        <div class="bento-tile" style="--tile-accent: #f472b6; --tile-glow: rgba(244, 114, 182, 0.14);">
+          <div>
+            <div class="bento-tile-head">
+              <span class="bento-eyebrow">Lighting &amp; Smart</span>
+              <div class="bento-icon">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/>
+                </svg>
+              </div>
+            </div>
+            <div class="mt-4">
+              <div class="bento-stat">Dual</div>
+              <div class="bento-title">AuraBeam &middot; App + Remote</div>
+            </div>
+          </div>
+          <div class="bento-meta-list">
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>Dual AuraBeam (24W &times; 2 LED)</span></div>
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>Warm Light &amp; White Light modes</span></div>
+            <div class="bento-meta-item"><span class="bento-meta-dot"></span><span>App + Handheld Remote Control</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ========================================================================
+           INLINE TECHNICAL SPECIFICATIONS (CATEGORIZED & DIRECTLY VIEWABLE)
+           ======================================================================== -->
+      <div id="detailedSpecsPanel" class="inline-specs-panel" aria-labelledby="specsHeading">
+        <div class="inline-specs-header">
+          <div>
+            <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest block mb-1">TECHNICAL SPECIFICATIONS</span>
+            <h3 id="specsHeading" class="text-2xl sm:text-3xl font-extrabold text-white">X6 Pro Details</h3>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="specs-tabs" role="tablist" aria-label="Specification Categories">
+            <button class="specs-tab-btn active" data-filter="all" role="tab" aria-selected="true">All Specifications</button>
+            <button class="specs-tab-btn" data-filter="core" role="tab" aria-selected="false">Core &amp; Build</button>
+            <button class="specs-tab-btn" data-filter="power" role="tab" aria-selected="false">Energy &amp; Electrical</button>
+            <button class="specs-tab-btn" data-filter="dimensions" role="tab" aria-selected="false">Dimensions</button>
+          </div>
+        </div>
+
+        <!-- Group 1: Core & Build -->
+        <div class="specs-group" data-group="core">
+          <div class="specs-group-title">Core Performance &amp; Structure</div>
+          <div class="specs-kv-grid">
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Model</span>
+              <span class="specs-kv-val text-cyan-400">X6 Pro</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Lifting Capacity</span>
+              <span class="specs-kv-val">35 kg</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Scissor Mechanism</span>
+              <span class="specs-kv-val text-cyan-400">Single X</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Drying System</span>
+              <span class="specs-kv-val">2 fans + 2 heaters</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Air Care</span>
+              <span class="specs-kv-val">IonHalo</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Disinfection</span>
+              <span class="specs-kv-val text-cyan-400">UV Light</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">AuraBeam</span>
+              <span class="specs-kv-val text-pink-400">Dual AuraBeam</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Control System</span>
+              <span class="specs-kv-val">Handheld Remote + App</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Inbuilt Clips</span>
+              <span class="specs-kv-val">9 Bars 10 Inbuilt Clips</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Extendable Poles</span>
+              <span class="specs-kv-val">4 poles 9 Bars</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group 2: Energy Consumption -->
+        <div class="specs-group" data-group="power">
+          <div class="specs-group-title">Energy Consumption</div>
+          <div class="specs-energy-grid">
+            <div class="specs-energy-card">
+              <div class="specs-energy-name">LED</div>
+              <div class="specs-energy-val">24W &times; 2 (Dual Color: Warm Light &amp; White Light)</div>
+            </div>
+            <div class="specs-energy-card">
+              <div class="specs-energy-name">Ionizer</div>
+              <div class="specs-energy-val">1W &times; 2</div>
+            </div>
+            <div class="specs-energy-card">
+              <div class="specs-energy-name">Heater</div>
+              <div class="specs-energy-val">400W &times; 2 (50&deg;C)</div>
+            </div>
+            <div class="specs-energy-card">
+              <div class="specs-energy-name">Fan</div>
+              <div class="specs-energy-val">20W &times; 2 (6 m/s)</div>
+            </div>
+            <div class="specs-energy-card">
+              <div class="specs-energy-name">Lifting Motor</div>
+              <div class="specs-energy-val">45W</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group 3: Electrical & Installation -->
+        <div class="specs-group" data-group="power">
+          <div class="specs-group-title">Electrical Requirements (Either One)</div>
+          <div class="specs-install-pills">
+            <span class="specs-install-chip">Light point</span>
+            <span class="specs-install-chip">6A Wires</span>
+            <span class="specs-install-chip">Wall socket / powerpoint (for 3-pin plug)</span>
+            <span class="specs-install-chip highlight">Free Standard Installation</span>
+          </div>
+        </div>
+
+        <!-- Group 4: Dimensions -->
+        <div class="specs-group" data-group="dimensions">
+          <div class="specs-group-title">Dimensions</div>
+          <div class="specs-kv-grid">
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Base Unit</span>
+              <span class="specs-kv-val">130 cm &times; 35 cm</span>
+            </div>
+            <div class="specs-kv-item">
+              <span class="specs-kv-label">Poles Width</span>
+              <span class="specs-kv-val">58 cm (90 cm recommended)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Panel Footer CTA -->
+        <div class="specs-panel-footer">
+          <p class="text-xs sm:text-sm text-neutral-400">Questions about your ceiling space? Chat with our specialist.</p>
+          <a href="https://wa.me/6588183211?text=Hi%20178%20Smartcare%2C%20I%20have%20questions%20about%20Smartvard%20X6%20Pro%20specifications!" 
+             target="_blank" 
+             rel="noopener" 
+             class="btn-enquire-modern py-2.5 px-5 text-xs">
+            <span>WhatsApp Specialist</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- COMPONENT LOGIC & INTERACTION ENGINE -->
+  <script>
+    (function() {
+      const CLIP_START = 9;
+      const CLIP_END = 39;
+
+      // Data sets for the modes
+      const mediaModes = {
+        video: {
+          type: "video",
+          bg: "https://178smartcare.sg/wp-content/uploads/2026/10/gray003001-scaled.png",
+          src: "https://178smartcare.sg/wp-content/uploads/2026/10/final-Helios-video.mp4",
+          poster: "https://178smartcare.sg/wp-content/uploads/2026/10/x6-Black-1920-by-1080.png",
+          titleFirst: "Meet",
+          titleRest: "X6 Pro",
+          date: "Maximum power, single-scissor strength.",
+          hint: "Scroll to expand"
+        },
+        image: {
+          type: "image",
+          bg: "https://178smartcare.sg/wp-content/uploads/2026/10/gray003001-scaled.png",
+          src: "https://178smartcare.sg/wp-content/uploads/2026/10/x6-Black-1920-by-1080.png",
+          titleFirst: "Meet",
+          titleRest: "X6 Pro",
+          date: "Maximum power, single-scissor strength.",
+          hint: "Scroll to expand"
+        },
+        youtube: {
+          type: "youtube",
+          bg: "https://178smartcare.sg/wp-content/uploads/2026/10/gray003001-scaled.png",
+          src: "https://www.youtube.com/embed/odlSIB2iqNw",
+          titleFirst: "Smartvard",
+          titleRest: "X6 Pro",
+          date: "Singapore Showroom Demonstration",
+          hint: "Scroll to expand"
+        }
+      };
+
+      // State variables
+      let currentMode = "video";
+      let scrollProgress = 0; // 0 to 1
+      let mediaFullyExpanded = false;
+      let showContent = false;
+      let isMobileState = window.innerWidth < 768;
+      let touchStartY = 0;
+      let videoActivated = false;
+      let youtubeActivated = false;
+
+      // DOM Elements
+      const heroBgLayer = document.getElementById("heroBgLayer");
+      const heroBgImg = document.getElementById("heroBgImg");
+      const mediaCard = document.getElementById("mediaCard");
+      const videoContainer = document.getElementById("videoContainer");
+      const heroVideo = document.getElementById("heroVideo");
+      const videoOverlay = document.getElementById("videoOverlay");
+      const imageContainer = document.getElementById("imageContainer");
+      const heroImage = document.getElementById("heroImage");
+      const imageOverlay = document.getElementById("imageOverlay");
+      const youtubeContainer = document.getElementById("youtubeContainer");
+      const heroYoutube = document.getElementById("heroYoutube");
+      const youtubeOverlay = document.getElementById("youtubeOverlay");
+      
+      const mediaDate = document.getElementById("mediaDate");
+      const mediaExpandHint = document.getElementById("mediaExpandHint");
+      const headlineFirstWord = document.getElementById("headlineFirstWord");
+      const headlineRest = document.getElementById("headlineRest");
+      const expandedContent = document.getElementById("expandedContent");
+      
+      // Settings Dock Elements
+      const settingsDock = document.getElementById("settingsDock");
+      const btnSettingsToggle = document.getElementById("btnSettingsToggle");
+      const settingsPopover = document.getElementById("settingsPopover");
+      const btnModeVideo = document.getElementById("btnModeVideo");
+      const btnModeImage = document.getElementById("btnModeImage");
+      const btnModeYoutube = document.getElementById("btnModeYoutube");
+      const btnQuickSpecs = document.getElementById("btnQuickSpecs");
+      const scrubSlider = document.getElementById("scrubSlider");
+      const scrubPercent = document.getElementById("scrubPercent");
+
+      // Inline Detailed Specifications Elements
+      const detailedSpecsPanel = document.getElementById("detailedSpecsPanel");
+      const btnScrollToSpecs = document.getElementById("btnScrollToSpecs");
+
+      // Settings Popover Toggle
+      function toggleSettings(forceState) {
+        const shouldOpen = typeof forceState === "boolean"
+          ? forceState
+          : !settingsPopover.classList.contains("open");
+        settingsPopover.classList.toggle("open", shouldOpen);
+        btnSettingsToggle.classList.toggle("open", shouldOpen);
+        btnSettingsToggle.setAttribute("aria-expanded", String(shouldOpen));
+      }
+
+      btnSettingsToggle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleSettings();
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!settingsDock.contains(e.target) && settingsPopover.classList.contains("open")) {
+          toggleSettings(false);
+        }
+      });
+
+      // Video Segment Playback Control (Starts paused on poster, plays 9s to 39s only when expanding)
+      function syncVideoPlayback(p) {
+        if (currentMode !== "video") {
+          if (!heroVideo.paused) heroVideo.pause();
+          return;
+        }
+
+        if (p > 0.01) {
+          if (!videoActivated) {
+            videoActivated = true;
+            if (heroVideo.readyState >= 1) {
+              heroVideo.currentTime = CLIP_START;
+            } else {
+              heroVideo.addEventListener("loadedmetadata", function onMeta() {
+                heroVideo.currentTime = CLIP_START;
+              }, { once: true });
+            }
+          } else if (heroVideo.currentTime < CLIP_START || heroVideo.currentTime >= CLIP_END) {
+            heroVideo.currentTime = CLIP_START;
+          }
+
+          if (heroVideo.paused) {
+            heroVideo.play().catch(() => {});
+          }
+        } else {
+          // Collapsed back to initial state: pause and stay still
+          if (!heroVideo.paused) {
+            heroVideo.pause();
+          }
+        }
+      }
+
+      // Enforce 9s -> 39s clip boundaries while playing
+      heroVideo.addEventListener("timeupdate", () => {
+        if (heroVideo.currentTime >= CLIP_END) {
+          heroVideo.currentTime = CLIP_START;
+        } else if (videoActivated && heroVideo.currentTime < CLIP_START && !heroVideo.paused) {
+          heroVideo.currentTime = CLIP_START;
+        }
+      });
+
+      // Smooth scroll to inline specifications panel (expands hero first if needed)
+      let highlightTimer = null;
+      function jumpToSpecs() {
+        toggleSettings(false);
+        if (scrollProgress < 1) {
+          setProgress(1);
+        }
+        requestAnimationFrame(() => {
+          detailedSpecsPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+          detailedSpecsPanel.classList.add("panel-highlight");
+          clearTimeout(highlightTimer);
+          highlightTimer = setTimeout(() => {
+            detailedSpecsPanel.classList.remove("panel-highlight");
+          }, 1200);
+        });
+      }
+
+      btnScrollToSpecs.addEventListener("click", jumpToSpecs);
+      btnQuickSpecs.addEventListener("click", jumpToSpecs);
+
+      // Inline Specifications Category Filter Tabs
+      const specsTabBtns = document.querySelectorAll(".specs-tab-btn");
+      const specsGroups = document.querySelectorAll(".specs-group");
+
+      specsTabBtns.forEach(tab => {
+        tab.addEventListener("click", () => {
+          const filter = tab.getAttribute("data-filter");
+          specsTabBtns.forEach(b => {
+            const isSelected = b === tab;
+            b.classList.toggle("active", isSelected);
+            b.setAttribute("aria-selected", String(isSelected));
+          });
+          specsGroups.forEach(group => {
+            const groupCat = group.getAttribute("data-group");
+            const show = filter === "all" || groupCat === filter;
+            group.classList.toggle("hidden-group", !show);
+          });
+        });
+      });
+
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && settingsPopover.classList.contains("open")) {
+          toggleSettings(false);
+        }
+      });
+
+      // Check Mobile resize
+      function checkMobile() {
+        isMobileState = window.innerWidth < 768;
+        applyProgress(scrollProgress);
+      }
+      window.addEventListener("resize", checkMobile);
+
+      // Mode Switcher Function
+      function switchMode(modeKey) {
+        if (!mediaModes[modeKey]) return;
+        currentMode = modeKey;
+        const config = mediaModes[modeKey];
+
+        // Reset Expansion Progress
+        scrollProgress = 0;
+        mediaFullyExpanded = false;
+        showContent = false;
+        videoActivated = false;
+        youtubeActivated = false;
+        scrubSlider.value = 0;
+        scrubPercent.textContent = "0%";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+
+        // Reset video cleanly to poster state
+        heroVideo.pause();
+        heroVideo.load();
+
+        // Update active buttons
+        [btnModeVideo, btnModeImage, btnModeYoutube].forEach(btn => {
+          btn.classList.remove("active");
+          btn.classList.add("inactive");
+        });
+
+        if (modeKey === "video") btnModeVideo.classList.replace("inactive", "active");
+        if (modeKey === "image") btnModeImage.classList.replace("inactive", "active");
+        if (modeKey === "youtube") btnModeYoutube.classList.replace("inactive", "active");
+
+        // Swap Content
+        heroBgImg.src = config.bg;
+        headlineFirstWord.textContent = config.titleFirst;
+        headlineRest.textContent = config.titleRest;
+        mediaDate.textContent = config.date;
+        mediaExpandHint.querySelector("span").textContent = config.hint;
+
+        // Container visibility
+        videoContainer.classList.add("hidden");
+        imageContainer.classList.add("hidden");
+        youtubeContainer.classList.add("hidden");
+
+        if (modeKey === "video") {
+          videoContainer.classList.remove("hidden");
+        } else if (modeKey === "image") {
+          imageContainer.classList.remove("hidden");
+        } else if (modeKey === "youtube") {
+          youtubeContainer.classList.remove("hidden");
+          heroYoutube.src = "about:blank";
+        }
+
+        applyProgress(0);
+      }
+
+      btnModeVideo.addEventListener("click", () => switchMode("video"));
+      btnModeImage.addEventListener("click", () => switchMode("image"));
+      btnModeYoutube.addEventListener("click", () => switchMode("youtube"));
+
+      scrubSlider.addEventListener("input", (e) => {
+        const val = parseFloat(e.target.value) / 100;
+        setProgress(val);
+      });
+
+      // Direct Math Application
+      function applyProgress(p) {
+        const vh = window.innerHeight;
+        const baseW = isMobileState ? 280 : 320;
+        const baseH = isMobileState
+          ? Math.min(360, Math.max(280, vh * 0.44))
+          : Math.min(410, Math.max(320, vh * 0.48));
+
+        const wGrowth = isMobileState ? 650 : 1200;
+        const hGrowth = isMobileState ? 220 : 420;
+        const textFactor = isMobileState ? 180 : 150;
+
+        const mediaWidth = baseW + p * wGrowth;
+        const mediaHeight = baseH + p * hGrowth;
+        const textTranslateX = p * textFactor;
+
+        // Centered cleanly at 50%
+        mediaCard.style.width = `${mediaWidth}px`;
+        mediaCard.style.height = `${mediaHeight}px`;
+        mediaCard.style.maxWidth = "94vw";
+        mediaCard.style.maxHeight = isMobileState ? "82vh" : "86vh";
+
+        // Background fades out smoothly
+        heroBgLayer.style.opacity = (1 - p).toFixed(3);
+
+        // Media dark overlay lightens as it expands
+        const overlayOpacity = Math.max(0.06, (0.56 - p * 0.5)).toFixed(3);
+        videoOverlay.style.opacity = overlayOpacity;
+        imageOverlay.style.opacity = overlayOpacity;
+        youtubeOverlay.style.opacity = Math.max(0.06, (0.4 - p * 0.34)).toFixed(3);
+
+        // Split headlines outward translation
+        headlineFirstWord.style.transform = `translateX(-${textTranslateX}vw)`;
+        headlineRest.style.transform = `translateX(${textTranslateX}vw)`;
+
+        // Subtext outward translation & gentle fade
+        const subtextOpacity = Math.max(0, 1 - p * 1.4).toFixed(3);
+        mediaDate.style.transform = `translateX(-${textTranslateX}vw)`;
+        mediaDate.style.opacity = subtextOpacity;
+        mediaExpandHint.style.transform = `translateX(${textTranslateX}vw)`;
+        mediaExpandHint.style.opacity = subtextOpacity;
+
+        // Sync scrub slider & percentage display
+        const pct = Math.round(p * 100);
+        scrubPercent.textContent = `${pct}%`;
+        if (document.activeElement !== scrubSlider) {
+          scrubSlider.value = pct;
+        }
+
+        // Control Video Playback (starts only on expand, 9s–39s)
+        syncVideoPlayback(p);
+
+        // Control YouTube playback (load embed only when expanding)
+        if (currentMode === "youtube" && p > 0.01 && !youtubeActivated) {
+          youtubeActivated = true;
+          heroYoutube.src = heroYoutube.getAttribute("data-src");
+        }
+
+        // Toggle Content Visibility
+        if (p >= 1) {
+          mediaFullyExpanded = true;
+          showContent = true;
+          expandedContent.classList.add("visible");
+        } else {
+          if (p < 0.75) {
+            showContent = false;
+            expandedContent.classList.remove("visible");
+          }
+          if (p < 1) {
+            mediaFullyExpanded = false;
+          }
+        }
+      }
+
+      function setProgress(newP) {
+        scrollProgress = Math.min(Math.max(newP, 0), 1);
+        applyProgress(scrollProgress);
+      }
+
+      // Wheel Event Handling
+      function handleWheel(e) {
+        if (mediaFullyExpanded && e.deltaY < 0 && window.scrollY <= 5) {
+          mediaFullyExpanded = false;
+          e.preventDefault();
+          const scrollDelta = e.deltaY * 0.0009;
+          setProgress(scrollProgress + scrollDelta);
+        } else if (!mediaFullyExpanded) {
+          e.preventDefault();
+          const scrollDelta = e.deltaY * 0.0009;
+          setProgress(scrollProgress + scrollDelta);
+        }
+      }
+
+      // Touch Event Handling
+      function handleTouchStart(e) {
+        touchStartY = e.touches[0].clientY;
+      }
+
+      function handleTouchMove(e) {
+        if (!touchStartY) return;
+
+        const touchY = e.touches[0].clientY;
+        const deltaY = touchStartY - touchY;
+
+        if (mediaFullyExpanded && deltaY < -20 && window.scrollY <= 5) {
+          mediaFullyExpanded = false;
+          e.preventDefault();
+          const scrollDelta = deltaY * 0.008;
+          setProgress(scrollProgress + scrollDelta);
+          touchStartY = touchY;
+        } else if (!mediaFullyExpanded) {
+          e.preventDefault();
+          const scrollFactor = deltaY < 0 ? 0.008 : 0.005;
+          const scrollDelta = deltaY * scrollFactor;
+          setProgress(scrollProgress + scrollDelta);
+          touchStartY = touchY;
+        }
+      }
+
+      function handleTouchEnd() {
+        touchStartY = 0;
+      }
+
+      function handleScroll() {
+        if (!mediaFullyExpanded && window.scrollY > 0) {
+          window.scrollTo(0, 0);
+        }
+      }
+
+      window.addEventListener("wheel", handleWheel, { passive: false });
+      window.addEventListener("touchstart", handleTouchStart, { passive: false });
+      window.addEventListener("touchmove", handleTouchMove, { passive: false });
+      window.addEventListener("touchend", handleTouchEnd);
+      window.addEventListener("scroll", handleScroll);
+
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowDown" && !mediaFullyExpanded) {
+          e.preventDefault();
+          setProgress(scrollProgress + 0.1);
+        } else if (e.key === "ArrowUp" && window.scrollY <= 5) {
+          if (!mediaFullyExpanded || scrollProgress >= 1) {
+            e.preventDefault();
+            setProgress(scrollProgress - 0.1);
+          }
+        }
+      });
+
+      // Initialize initial frame (paused on poster)
+      applyProgress(0);
+    })();
+  </script>
+
+</body>
+</html>

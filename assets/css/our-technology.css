@@ -1,0 +1,108 @@
+/* ==========================================================================
+   SMARTCARE OUR-TECHNOLOGY.CSS - 1:1 SOURCE FROM html/our-technology.html
+   ========================================================================== */
+
+.svtech,.svtech *{box-sizing:border-box;margin:0;padding:0}
+.svtech{
+  --blk:#0a0a0a; --ink:#171717; --grey:#5f6368; --ash:#9aa0a6; --line:#e6e6e6; --mist:#f5f5f6;
+  --glass-l:rgba(255,255,255,.62); --glass-brd-l:rgba(255,255,255,.7);
+  --glass-d:rgba(20,20,24,.5); --glass-brd-d:rgba(255,255,255,.16);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;background:#fff;overflow-x:hidden;width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);
+}
+.svtech a{text-decoration:none;color:inherit}
+.svtech img,.svtech video{max-width:100%;display:block}
+.svtech .wrap{max-width:1180px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+.svtech h1,.svtech h2,.svtech h3{line-height:1.15;letter-spacing:-.02em;font-weight:800}
+.svtech .eyebrow{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ash);margin-bottom:14px}
+
+/* buttons */
+.svtech .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;border:1.5px solid transparent;transition:transform .15s,background .2s,color .2s;overflow:hidden;z-index:0}
+.svtech .btn-dark{background:var(--blk);color:#fff}.svtech .btn-dark:hover{transform:translateY(-2px)}
+.svtech .btn-light{background:#fff;color:#0a0a0a;border-color:#fff}.svtech .btn-light:hover{transform:translateY(-2px);background:#ededed}
+.svtech .btn-glass{background:rgba(255,255,255,.18);color:#fff;border-color:rgba(255,255,255,.65);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.svtech .btn-glass:hover{background:#fff;color:var(--blk)}
+.svtech .btn-outline{background:transparent;color:var(--blk);border-color:var(--ink)}.svtech .btn-outline:hover{background:var(--blk);color:#fff}
+@keyframes svtech-aura-slide{to{background-position:300% 0}}
+@keyframes svtech-aura-glow{0%,100%{box-shadow:0 0 18px rgba(255,59,59,.5)}25%{box-shadow:0 0 18px rgba(255,229,59,.5)}50%{box-shadow:0 0 18px rgba(55,214,122,.5)}75%{box-shadow:0 0 18px rgba(91,107,255,.5)}}
+.svtech .btn::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:linear-gradient(90deg,#ff3b3b,#ff8a2c,#ffe53b,#37d67a,#33c4ff,#5b6bff,#b15bff,#ff3b3b);background-size:300% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:svtech-aura-slide 5s linear infinite;pointer-events:none}
+.svtech .btn:hover{animation:svtech-aura-glow 3s linear infinite}
+
+/* aura text + fallback */
+@keyframes svtech-aura-text{to{background-position:300% 0}}
+.svtech .aura-text{background:linear-gradient(135deg, #38bdf8 0%, #a855f7 50%, #ec4899 100%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:svtech-aura-text 6s linear infinite;filter:drop-shadow(0 0 12px rgba(255,255,255,.18))}
+@supports not ((-webkit-background-clip:text) or (background-clip:text)){.svtech .aura-text{color:#fff;-webkit-text-fill-color:#fff}}
+
+/* sections */
+.svtech-sec{padding:82px 0;position:relative}
+.svtech-sec.mist{background:var(--mist)}
+.svtech-sec.dark{background:#0a0a0a;color:#fff}
+.svtech-head{max-width:740px;margin:0 auto 46px;text-align:center}
+.svtech-head h2{font-size:clamp(26px,4vw,42px)}
+.svtech-head p{color:var(--grey);font-size:17px;margin-top:14px}
+.svtech-sec.dark .svtech-head p{color:#b7b7b7}
+
+/* reveal */
+.svtech.svtech-anim .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.svtech.svtech-anim .reveal.in{opacity:1;transform:none}
+.svtech .reveal.d1{transition-delay:.08s}.svtech .reveal.d2{transition-delay:.16s}.svtech .reveal.d3{transition-delay:.24s}
+
+/* HERO */
+.svtech-hero{position:relative;background:radial-gradient(120% 120% at 50% 0,#16161a 0,#0a0a0a 62%);color:#fff;padding:120px 0 84px;text-align:center;overflow:hidden}
+.svtech-hero h1{font-size:clamp(32px,5.4vw,56px);color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.svtech-hero p{color:#d6d6da;font-size:clamp(16px,2.1vw,19px);max-width:62ch;margin:18px auto 28px}
+.svtech-hero .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.svtech-orb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.5;pointer-events:none;width:360px;height:360px;background:radial-gradient(circle,#2a2a30,transparent 70%)}
+
+/* PILLARS */
+.svtech-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svtech-pill{border-radius:16px;padding:24px;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.svtech-pill b{display:block;font-size:18px;color:#fff;margin-bottom:4px}
+.svtech-pill span{color:#b7b7b7;font-size:14px}
+
+/* TECH GRID */
+.svtech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svtech-card{border-radius:18px;padding:30px;background:var(--glass-l);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid var(--glass-brd-l);box-shadow:0 10px 36px rgba(0,0,0,.08);transition:transform .25s,box-shadow .25s}
+.svtech-card:hover{transform:translateY(-5px);box-shadow:0 22px 50px rgba(0,0,0,.14)}
+.svtech-ico{width:52px;height:52px;border-radius:14px;background:#0a0a0a;color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.svtech-ico svg{width:25px;height:25px}
+.svtech-card h3{font-size:18px;margin-bottom:8px;color:var(--ink)}
+.svtech-card h3 .tag{font-size:10px;font-weight:800;letter-spacing:.06em;background:#0a0a0a;color:#fff;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.svtech-card p{color:var(--grey);font-size:14.5px}
+
+/* FEATURE (video + text) */
+.svtech-feat{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.svtech-feat.rev .media{order:2}
+.svtech-feat .media{position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:16/10;box-shadow:0 22px 56px rgba(0,0,0,.2)}
+.svtech-feat .media video{width:100%;height:100%;object-fit:cover}
+.svtech-feat .media .chip{position:absolute;top:14px;left:14px;z-index:2;font-size:12px;font-weight:700;letter-spacing:.06em;padding:6px 12px;border-radius:999px;color:#fff;background:rgba(18,18,22,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18)}
+.svtech-feat .txt h2{font-size:clamp(24px,3.4vw,36px);margin-bottom:14px}
+.svtech-feat .txt p{color:#3a3a3a;font-size:16.5px;margin-bottom:14px}
+.svtech-sec.dark .svtech-feat .txt p{color:#bcbcbc}
+.svtech-feat .txt ul{list-style:none;margin:16px 0 24px}
+.svtech-feat .txt li{padding:8px 0 8px 28px;position:relative;font-weight:500}
+.svtech-feat .txt li:before{content:"\2713";position:absolute;left:0;color:currentColor;font-weight:800}
+
+@media(max-width:900px){.svtech-pillars{grid-template-columns:1fr}.svtech-grid{grid-template-columns:1fr 1fr}.svtech-feat{grid-template-columns:1fr;gap:26px}.svtech-feat.rev .media{order:0}}
+@media(max-width:560px){.svtech-sec{padding:56px 0}.svtech-hero{padding:96px 0 64px}.svtech-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.svtech .btn::before,.svtech .btn:hover{animation:none}.svtech.svtech-anim .reveal{opacity:1;transform:none;transition:none}}
+
+.svtech-two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .svtech-block{border-radius:20px;padding:34px;background:var(--glass-d);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--glass-brd-d)}
+  .svtech-block .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);font-weight:700;margin-bottom:10px}
+  .svtech-block h3{font-size:22px;color:#fff;margin-bottom:10px}
+  .svtech-block p{color:#bcbcbc;font-size:15px}
+  @media(max-width:880px){.svtech-two{grid-template-columns:1fr}}
+
+.svtech-faq{max-width:840px;margin:0 auto}
+  .svtech-q{border-radius:14px;margin-bottom:14px;overflow:hidden;background:var(--glass-l);border:1px solid var(--glass-brd-l)}
+  .svtech-q button{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:20px 22px;font-size:16.5px;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:inherit}
+  .svtech-q .ans{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px}
+  .svtech-q .ans p{color:#444;font-size:15px;padding-bottom:20px}
+  .svtech-q .pm{flex:0 0 auto;width:24px;height:24px;position:relative}
+  .svtech-q .pm:before,.svtech-q .pm:after{content:"";position:absolute;background:#0a0a0a;border-radius:2px}
+  .svtech-q .pm:before{top:11px;left:3px;right:3px;height:2px}.svtech-q .pm:after{left:11px;top:3px;bottom:3px;width:2px;transition:transform .3s}
+  .svtech-q.open .pm:after{transform:scaleY(0)}
+  .svtech-cta{position:relative;background:#0a0a0a;color:#fff;text-align:center;padding:82px 0;overflow:hidden}
+  .svtech-cta h2{font-size:clamp(26px,4.2vw,42px);max-width:22ch;margin:0 auto 14px;color:#fff}
+  .svtech-cta p{color:#d6d6d6;font-size:17px;max-width:52ch;margin:0 auto 26px}
+  .svtech-cta .cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}

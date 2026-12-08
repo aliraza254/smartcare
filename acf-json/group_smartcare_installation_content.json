@@ -1,0 +1,555 @@
+{
+    "key": "group_smartcare_installation_content",
+    "title": "Installation Page Content",
+    "fields": [
+        {
+            "key": "field_tab_inst_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_hero_eyebrow",
+            "label": "Eyebrow",
+            "name": "inst_hero_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Installation"
+        },
+        {
+            "key": "field_inst_hero_heading",
+            "label": "Heading (H1)",
+            "name": "inst_hero_heading",
+            "type": "text",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;certified electricians&lt;/span&gt;"
+        },
+        {
+            "key": "field_inst_hero_lead",
+            "label": "Lead Paragraph",
+            "name": "inst_hero_lead",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_inst_hero_buttons",
+            "label": "Hero CTA Buttons",
+            "name": "inst_hero_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_inst_hbtn_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_inst_hbtn_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_inst_where",
+            "label": "2. Where We Install",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_where_eyebrow",
+            "label": "Eyebrow",
+            "name": "inst_where_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Where we install"
+        },
+        {
+            "key": "field_inst_where_heading",
+            "label": "Heading (H2)",
+            "name": "inst_where_heading",
+            "type": "text",
+            "instructions": "E.g. Concrete, false ceiling or balcony"
+        },
+        {
+            "key": "field_inst_where_lead",
+            "label": "Subtitle / Description",
+            "name": "inst_where_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_inst_where_cards",
+            "label": "Installation Location Cards",
+            "name": "inst_where_cards",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Location Card",
+            "sub_fields": [
+                {
+                    "key": "field_inst_wc_icon",
+                    "label": "Icon",
+                    "name": "icon_type",
+                    "type": "select",
+                    "choices": {
+                        "concrete": "Concrete Ceiling (House)",
+                        "false_ceiling": "False Ceiling (Grid/Frame)",
+                        "balcony": "Balcony / Outdoor Area"
+                    },
+                    "default_value": "concrete"
+                },
+                {
+                    "key": "field_inst_wc_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_inst_wc_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "textarea",
+                    "rows": 2
+                }
+            ]
+        },
+        {
+            "key": "field_tab_inst_cost",
+            "label": "3. Cost & Packages",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_cost_eyebrow",
+            "label": "Section Eyebrow",
+            "name": "inst_cost_eyebrow",
+            "type": "text",
+            "instructions": "E.g. What it costs"
+        },
+        {
+            "key": "field_inst_cost_heading",
+            "label": "Section Heading (H2)",
+            "name": "inst_cost_heading",
+            "type": "text",
+            "instructions": "E.g. Standard vs non-standard installation"
+        },
+        {
+            "key": "field_inst_free_tag",
+            "label": "Free Standard Tag",
+            "name": "inst_free_tag",
+            "type": "text",
+            "default_value": "Free standard installation"
+        },
+        {
+            "key": "field_inst_free_heading",
+            "label": "Free Standard Heading",
+            "name": "inst_free_heading",
+            "type": "text",
+            "default_value": "Included with any model"
+        },
+        {
+            "key": "field_inst_free_items",
+            "label": "Free Standard Checklist Items",
+            "name": "inst_free_items",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Item",
+            "sub_fields": [
+                {
+                    "key": "field_inst_fi_text",
+                    "label": "Item Text",
+                    "name": "text",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_inst_paid_tag",
+            "label": "Non-Standard Tag",
+            "name": "inst_paid_tag",
+            "type": "text",
+            "default_value": "Non-standard, additional"
+        },
+        {
+            "key": "field_inst_paid_heading",
+            "label": "Non-Standard Heading",
+            "name": "inst_paid_heading",
+            "type": "text",
+            "default_value": "Charged based on your setup"
+        },
+        {
+            "key": "field_inst_paid_items",
+            "label": "Non-Standard Checklist with Prices",
+            "name": "inst_paid_items",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Item",
+            "sub_fields": [
+                {
+                    "key": "field_inst_pi_name",
+                    "label": "Service Description",
+                    "name": "service_name",
+                    "type": "text"
+                },
+                {
+                    "key": "field_inst_pi_price",
+                    "label": "Price Tag",
+                    "name": "price_label",
+                    "type": "text",
+                    "instructions": "E.g. $50, $60, Additional, By distance"
+                }
+            ]
+        },
+        {
+            "key": "field_inst_consult_text",
+            "label": "Consultation Note Text",
+            "name": "inst_consult_text",
+            "type": "text",
+            "instructions": "E.g. Unsure about your laundry area? Contact us for a free consultation."
+        },
+        {
+            "key": "field_inst_consult_url",
+            "label": "Consultation Link URL",
+            "name": "inst_consult_url",
+            "type": "url"
+        },
+        {
+            "key": "field_tab_inst_elec",
+            "label": "4. Power & Old Rack",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_elec_kicker",
+            "label": "Electrical Kicker",
+            "name": "inst_elec_kicker",
+            "type": "text",
+            "default_value": "Electrical requirement"
+        },
+        {
+            "key": "field_inst_elec_heading",
+            "label": "Electrical Heading",
+            "name": "inst_elec_heading",
+            "type": "text",
+            "default_value": "Power supply"
+        },
+        {
+            "key": "field_inst_elec_desc",
+            "label": "Electrical Description",
+            "name": "inst_elec_desc",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_inst_elec_amps",
+            "label": "Amp Specification Badges",
+            "name": "inst_elec_amps",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Badge",
+            "sub_fields": [
+                {
+                    "key": "field_inst_amp_tag",
+                    "label": "Badge Text",
+                    "name": "tag_label",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_inst_old_kicker",
+            "label": "Old Rack Kicker",
+            "name": "inst_old_kicker",
+            "type": "text",
+            "default_value": "Included with installation"
+        },
+        {
+            "key": "field_inst_old_heading",
+            "label": "Old Rack Heading",
+            "name": "inst_old_heading",
+            "type": "text",
+            "default_value": "We handle the old rack too"
+        },
+        {
+            "key": "field_inst_old_desc",
+            "label": "Old Rack Description",
+            "name": "inst_old_desc",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_inst_old_note",
+            "label": "Old Rack Footnote",
+            "name": "inst_old_note",
+            "type": "text",
+            "instructions": "E.g. Please note: we do not provide painting services on the same day of installation."
+        },
+        {
+            "key": "field_tab_inst_virt",
+            "label": "5. Virtual Assessment",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_virt_eyebrow",
+            "label": "Eyebrow",
+            "name": "inst_virt_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Not sure yet?"
+        },
+        {
+            "key": "field_inst_virt_heading",
+            "label": "Heading",
+            "name": "inst_virt_heading",
+            "type": "text",
+            "instructions": "E.g. Virtual area assessment on WhatsApp"
+        },
+        {
+            "key": "field_inst_virt_lead",
+            "label": "Description",
+            "name": "inst_virt_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_inst_virt_cards",
+            "label": "Virtual Steps Cards",
+            "name": "inst_virt_cards",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add Step",
+            "sub_fields": [
+                {
+                    "key": "field_inst_vc_icon",
+                    "label": "Icon",
+                    "name": "icon_type",
+                    "type": "select",
+                    "choices": {
+                        "camera": "Camera (Capture)",
+                        "whatsapp": "WhatsApp (Send)",
+                        "evaluate": "Checklist / Evaluation",
+                        "recommend": "Lightbulb / Recommendation"
+                    },
+                    "default_value": "camera"
+                },
+                {
+                    "key": "field_inst_vc_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_inst_vc_desc",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_inst_virt_btn",
+            "label": "WhatsApp CTA Button",
+            "name": "inst_virt_btn",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_tab_inst_map",
+            "label": "6. Showroom & Map",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_map_eyebrow",
+            "label": "Eyebrow",
+            "name": "inst_map_eyebrow",
+            "type": "text",
+            "instructions": "E.g. Visit us"
+        },
+        {
+            "key": "field_inst_map_heading",
+            "label": "Heading (H2)",
+            "name": "inst_map_heading",
+            "type": "text",
+            "instructions": "E.g. Our Kaki Bukit showroom"
+        },
+        {
+            "key": "field_inst_map_lead",
+            "label": "Description / Hours",
+            "name": "inst_map_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_inst_map_embed",
+            "label": "Google Map Embed (Overrides Global)",
+            "name": "inst_map_embed",
+            "type": "textarea",
+            "instructions": "Leave blank to automatically use the Global Showroom Map from Theme Settings.",
+            "rows": 3
+        },
+        {
+            "key": "field_tab_inst_faqs",
+            "label": "7. Installation FAQs",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_faq_eyebrow",
+            "label": "Eyebrow",
+            "name": "inst_faq_eyebrow",
+            "type": "text",
+            "default_value": "FAQs"
+        },
+        {
+            "key": "field_inst_faq_heading",
+            "label": "Heading",
+            "name": "inst_faq_heading",
+            "type": "text",
+            "default_value": "Installation questions"
+        },
+        {
+            "key": "field_inst_faq_items",
+            "label": "FAQ Items",
+            "name": "inst_faq_items",
+            "type": "repeater",
+            "layout": "row",
+            "button_label": "Add FAQ Question",
+            "sub_fields": [
+                {
+                    "key": "field_inst_fq_q",
+                    "label": "Question",
+                    "name": "question",
+                    "type": "text"
+                },
+                {
+                    "key": "field_inst_fq_a",
+                    "label": "Answer",
+                    "name": "answer",
+                    "type": "textarea",
+                    "rows": 3
+                }
+            ]
+        },
+        {
+            "key": "field_tab_inst_cta",
+            "label": "8. Final CTA",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_cta_heading",
+            "label": "Heading",
+            "name": "inst_cta_heading",
+            "type": "text",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;book your installation?&lt;/span&gt;"
+        },
+        {
+            "key": "field_inst_cta_lead",
+            "label": "Description",
+            "name": "inst_cta_lead",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_inst_cta_buttons",
+            "label": "CTA Buttons",
+            "name": "inst_cta_buttons",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Button",
+            "sub_fields": [
+                {
+                    "key": "field_inst_cbtn_link",
+                    "label": "Link",
+                    "name": "link",
+                    "type": "link",
+                    "return_format": "array"
+                },
+                {
+                    "key": "field_inst_cbtn_style",
+                    "label": "Style",
+                    "name": "style",
+                    "type": "select",
+                    "choices": {
+                        "light": "Light Pill",
+                        "glass": "Glass Pill",
+                        "dark": "Dark Pill",
+                        "outline": "Outline Pill"
+                    },
+                    "default_value": "light"
+                }
+            ]
+        },
+        {
+            "key": "field_tab_inst_schema",
+            "label": "9. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_inst_custom_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_inst_schema",
+            "type": "textarea",
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; or tracking scripts here. Yoast SEO automatically handles standard meta tags and BreadcrumbList.",
+            "rows": 6
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-installation.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-installation.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "installation"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1793360214
+}

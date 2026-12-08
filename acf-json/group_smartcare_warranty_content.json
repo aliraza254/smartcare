@@ -1,0 +1,157 @@
+{
+    "key": "group_smartcare_warranty_content",
+    "title": "Warranty Registration Page Content",
+    "fields": [
+        {
+            "key": "field_tab_wr_hero",
+            "label": "1. Hero Section",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_wr_hero_eyebrow",
+            "label": "Eyebrow",
+            "name": "wr_hero_eyebrow",
+            "type": "text",
+            "default_value": "Warranty Registration"
+        },
+        {
+            "key": "field_wr_hero_heading",
+            "label": "Heading (H1)",
+            "name": "wr_hero_heading",
+            "type": "text",
+            "instructions": "Supports HTML like &lt;span class=\"aura-text\"&gt;warranty&lt;/span&gt;",
+            "default_value": "Activate your <span class=\"aura-text\">warranty</span>"
+        },
+        {
+            "key": "field_wr_hero_lead",
+            "label": "Lead Paragraph",
+            "name": "wr_hero_lead",
+            "type": "textarea",
+            "rows": 3,
+            "default_value": "Register your Smartvard automated laundry system to activate coverage. It only takes a minute, just have your order details and installation date ready."
+        },
+        {
+            "key": "field_tab_wr_form",
+            "label": "2. Registration Form",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_wr_card_heading",
+            "label": "Card Heading",
+            "name": "wr_card_heading",
+            "type": "text",
+            "default_value": "Registration details"
+        },
+        {
+            "key": "field_wr_card_sub",
+            "label": "Card Subtitle",
+            "name": "wr_card_sub",
+            "type": "text",
+            "default_value": "Fill in your details below and we will confirm your warranty by email."
+        },
+        {
+            "key": "field_wr_form_shortcode",
+            "label": "Fluent Form Shortcode",
+            "name": "wr_form_shortcode",
+            "type": "text",
+            "instructions": "Paste your Fluent Forms shortcode here (e.g. [fluentform id=\"1\"]). Form fields and submit button automatically inherit the theme's custom styling and animated rainbow border."
+        },
+        {
+            "key": "field_tab_wr_side",
+            "label": "3. Sidebar Instructions",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_wr_side_heading",
+            "label": "Sidebar Heading",
+            "name": "wr_side_heading",
+            "type": "text",
+            "default_value": "Before you start"
+        },
+        {
+            "key": "field_wr_side_bullets",
+            "label": "Instruction Checklist Items",
+            "name": "wr_side_bullets",
+            "type": "repeater",
+            "layout": "table",
+            "button_label": "Add Instruction",
+            "sub_fields": [
+                {
+                    "key": "field_wr_sb_text",
+                    "label": "Instruction Text",
+                    "name": "text",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_wr_side_help_text",
+            "label": "Help Link Text",
+            "name": "wr_side_help_text",
+            "type": "text",
+            "instructions": "E.g. Need a hand? WhatsApp us or view warranty terms."
+        },
+        {
+            "key": "field_wr_side_help_url",
+            "label": "Help Link URL",
+            "name": "wr_side_help_url",
+            "type": "url",
+            "instructions": "E.g. https://wa.me/6588183211"
+        },
+        {
+            "key": "field_tab_wr_schema",
+            "label": "4. SEO & Schema",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_wr_custom_schema",
+            "label": "Custom Extra JSON-LD Schema / Meta",
+            "name": "custom_wr_schema",
+            "type": "textarea",
+            "instructions": "Paste raw &lt;script type=\"application/ld+json\"&gt; or tracking scripts here. Yoast SEO automatically handles standard meta tags and BreadcrumbList.",
+            "rows": 6
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-warranty-registration.php"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "templates/page-warranty-registration.php"
+            }
+        ],
+        [
+            {
+                "param": "page",
+                "operator": "==",
+                "value": "warranty-registration"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true,
+    "modified": 1793360214
+}

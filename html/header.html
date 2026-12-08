@@ -1,0 +1,224 @@
+<style>
+.svh,.svh *{box-sizing:border-box;margin:0;padding:0}
+.svh{
+  --blk:#0a0a0a; --ash:#9aa0a6; --line:#1f1f1f; --glass-brd:rgba(255,255,255,.16);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.svh a{text-decoration:none;color:inherit}
+
+/* ---- moving announcement bar (scrolls away) ---- */
+.svh-marquee{background:linear-gradient(90deg,#000,#1a1a1a,#000);color:#fff;height:36px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.08)}
+.svh-track{display:flex;white-space:nowrap;will-change:transform;animation:svh-scroll 28s linear infinite}
+.svh-track:hover{animation-play-state:paused}
+.svh-track span{display:inline-flex;align-items:center;font-size:12.5px;font-weight:600;letter-spacing:.04em;color:#e8e8e8;padding:0 26px}
+.svh-track span b{color:#fff;font-weight:800}
+.svh-track span i{font-style:normal;color:var(--ash);margin:0 4px}
+@keyframes svh-scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ---- STICKY solid bar (shrinks on scroll) ---- */
+.svh-barwrap{position:sticky;top:0;z-index:99990;background:var(--blk);border-bottom:1px solid var(--line);transition:background .25s,box-shadow .25s}
+.svh-barwrap.scrolled{background:rgba(10,10,10,.96);-webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%);box-shadow:0 8px 28px rgba(0,0,0,.45)}
+.svh-bar{display:flex;align-items:center;gap:16px;max-width:1280px;margin:0 auto;padding:16px 24px;transition:padding .25s}
+.svh-barwrap.scrolled .svh-bar{padding:9px 24px}
+
+.svh-burger{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:11px;cursor:pointer;flex:0 0 auto;background:rgba(255,255,255,.07);border:1px solid var(--glass-brd);border-radius:12px;transition:background .2s,transform .2s}
+.svh-burger:hover{background:rgba(255,255,255,.16)}
+.svh-burger:active{transform:scale(.95)}
+.svh-burger span{display:block;height:2px;width:100%;background:#fff;border-radius:2px}
+
+.svh-logo{display:flex;align-items:center;flex:0 0 auto}
+.svh-logo img{height:44px;width:auto;display:block;filter:brightness(0) invert(1);transition:height .25s} /* force WHITE logo */
+.svh-barwrap.scrolled .svh-logo img{height:34px}
+
+.svh-spacer{flex:1 1 auto}
+
+.svh-phone{display:inline-flex;align-items:center;gap:7px;color:#fff;font-weight:600;font-size:14px}
+.svh-phone svg{width:16px;height:16px;color:#fff}
+.svh-phone:hover{color:#e0e0e0}
+
+.svh-cart{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;flex:0 0 auto;background:rgba(255,255,255,.07);border:1px solid var(--glass-brd);color:#fff;transition:background .2s}
+.svh-cart:hover{background:rgba(255,255,255,.16)}
+.svh-cart svg{width:20px;height:20px;color:#fff}
+.svh-cart .count{position:absolute;top:-6px;right:-6px;min-width:19px;height:19px;padding:0 5px;background:#fff;color:#0a0a0a;border-radius:999px;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;line-height:1}
+
+/* enquire, white pill, forced BLACK text */
+.svh-cta{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;background:#fff;padding:11px 18px;border-radius:999px;font-weight:800;font-size:14px;letter-spacing:.2px;white-space:nowrap;border:1px solid #fff;transition:transform .15s,background .2s}
+.svh-cta,.svh-cta *{color:#0a0a0a !important}
+.svh-cta:hover{transform:translateY(-1px);background:#ededed}
+.svh-cta svg{width:16px;height:16px}
+.svh-cta svg path{fill:#0a0a0a}
+
+/* ---- left drawer ---- */
+.svh-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;z-index:99991}
+.svh-overlay.open{opacity:1;visibility:visible}
+.svh-drawer{position:fixed;top:0;left:0;height:100%;width:330px;max-width:88vw;z-index:99992;background:rgba(10,10,12,.96);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);color:#fff;transform:translateX(-100%);transition:transform .34s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;box-shadow:8px 0 50px rgba(0,0,0,.5);border-right:1px solid var(--glass-brd)}
+.svh-drawer.open{transform:translateX(0)}
+.svh-drawer-top{display:flex;align-items:center;justify-content:space-between;padding:20px;border-bottom:1px solid rgba(255,255,255,.1)}
+.svh-drawer-top img{height:34px;width:auto;filter:brightness(0) invert(1)}
+.svh-close{width:42px;height:42px;border:1px solid var(--glass-brd);border-radius:12px;background:rgba(255,255,255,.07);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .2s}
+.svh-close:hover{background:rgba(255,255,255,.16)}
+.svh-nav{padding:8px 0;overflow-y:auto;flex:1}
+.svh-nav a{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;font-size:15px;font-weight:500;color:#e9e9e9;border-bottom:1px solid rgba(255,255,255,.06);transition:background .2s,padding .2s,color .2s}
+.svh-nav a:hover{background:rgba(255,255,255,.06);color:#fff;padding-left:30px}
+.svh-nav a .tag{font-size:10px;font-weight:800;letter-spacing:.08em;background:#fff;color:#0a0a0a;border-radius:999px;padding:3px 8px}
+.svh-nav a .arr{color:var(--ash);font-size:13px}
+.svh-drawer-foot{padding:18px 24px;border-top:1px solid rgba(255,255,255,.1)}
+.svh-drawer-foot .svh-cta{width:100%;justify-content:center;margin-bottom:12px}
+.svh-drawer-foot .svh-call{display:flex;align-items:center;justify-content:center;gap:8px;color:#cfcfcf;font-size:13px;font-weight:600}
+.svh-drawer-foot .svh-call:hover{color:#fff}
+
+@media(max-width:620px){
+  .svh-bar{padding:11px 16px;gap:10px}
+  .svh-barwrap.scrolled .svh-bar{padding:7px 16px}
+  .svh-logo img{height:36px}
+  .svh-phone{display:none}
+  .svh-marquee{height:32px}
+  .svh-track span{font-size:11.5px;padding:0 18px}
+  .svh-cta{padding:10px 14px;font-size:13px}
+}
+
+/* ===== 3D LOGO PRELOADER (site-wide loading screen) ===== */
+.svh-pre{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 120% at 50% 40%,#141418 0,#070708 72%);transition:opacity .7s ease,visibility .7s ease}
+.svh-pre.done{opacity:0;visibility:hidden}
+.svh-pre-stage{position:relative;width:240px;height:240px;display:flex;align-items:center;justify-content:center;perspective:900px}
+.svh-pre-ring{position:absolute;width:198px;height:198px;border-radius:50%;background:conic-gradient(from 0deg,#ff3b3b,#ff8a2c,#ffe53b,#37d67a,#33c4ff,#5b6bff,#b15bff,#ff3b3b);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 6px),#000 calc(100% - 5px));mask:radial-gradient(farthest-side,transparent calc(100% - 6px),#000 calc(100% - 5px));filter:drop-shadow(0 0 18px rgba(255,255,255,.22));opacity:.95;animation:svh-pre-spin 2.4s linear infinite}
+.svh-pre-glow{position:absolute;width:220px;height:220px;border-radius:50%;filter:blur(50px);opacity:.5;background:conic-gradient(from 0deg,#ff3b3b,#ffe53b,#33c4ff,#b15bff,#ff3b3b);animation:svh-pre-spin 6s linear infinite reverse}
+.svh-pre-logo{position:relative;z-index:2;width:120px;height:auto;display:block;filter:brightness(0) invert(1) drop-shadow(0 6px 22px rgba(0,0,0,.6));animation:svh-pre-in 1.15s cubic-bezier(.2,.7,.2,1) both}
+.svh-pre-bar{position:absolute;bottom:-44px;left:50%;transform:translateX(-50%);width:140px;height:3px;border-radius:999px;background:rgba(255,255,255,.15);overflow:hidden}
+.svh-pre-bar i{position:absolute;top:0;bottom:0;width:40%;border-radius:999px;background:#fff;animation:svh-pre-load 1.15s ease-in-out infinite}
+@keyframes svh-pre-spin{to{transform:rotate(360deg)}}
+@keyframes svh-pre-in{0%{opacity:0;transform:rotateY(-90deg) scale(.7)}60%{opacity:1}100%{opacity:1;transform:rotateY(0) scale(1)}}
+@keyframes svh-pre-load{0%{left:-40%}100%{left:100%}}
+@media(prefers-reduced-motion:reduce){.svh-pre-ring,.svh-pre-glow,.svh-pre-logo,.svh-pre-bar i{animation:none}}
+
+/* ===== force phone + cart visible (beats theme link colors) ===== */
+.svh-phone,.svh-phone *{color:#fff !important}
+.svh-cart,.svh-cart svg{color:#fff !important}
+
+/* ===== AURA BEAM illuminated Enquire button (RGB) ===== */
+@keyframes svh-aura-slide{to{background-position:300% 0}}
+@keyframes svh-aura-glow{0%,100%{box-shadow:0 0 14px rgba(255,59,59,.55)}25%{box-shadow:0 0 14px rgba(255,229,59,.55)}50%{box-shadow:0 0 14px rgba(55,214,122,.55)}75%{box-shadow:0 0 14px rgba(91,107,255,.55)}}
+.svh-cta{position:relative;z-index:0;border-color:transparent;animation:svh-aura-glow 6s linear infinite}
+.svh-cta::before{content:"";position:absolute;inset:0;border-radius:999px;padding:2px;background:linear-gradient(90deg,#ff3b3b,#ff8a2c,#ffe53b,#37d67a,#33c4ff,#5b6bff,#b15bff,#ff3b3b);background-size:300% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:svh-aura-slide 5s linear infinite;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.svh-cta,.svh-cta::before{animation:none}}
+</style>
+
+<div class="svh">
+  <!-- ===== 3D LOGO LOADING SCREEN (delete this block to disable) ===== -->
+  <div class="svh-pre" id="svhPre" role="status" aria-label="Loading Smartvard">
+    <div class="svh-pre-stage">
+      <div class="svh-pre-glow"></div>
+      <div class="svh-pre-ring"></div>
+      <img class="svh-pre-logo" src="https://178smartcare.sg/wp-content/uploads/2024/10/178c-e1729931627667.webp" alt="178 Smartcare Smartvard" width="120">
+      <div class="svh-pre-bar"><i></i></div>
+    </div>
+  </div>
+
+  <!-- moving announcement bar -->
+  <div class="svh-marquee" aria-label="Announcements">
+    <div class="svh-track">
+      <span><b>NEW</b><i>&middot;</i>Helios &amp; HexaGale Automated Laundry Systems </span>
+      <span>Ready to install within <b>7 days</b></span>
+      <span><b>Free</b> on-site measurement across Singapore</span>
+      <span>Island-wide delivery <i>•</i> DustHalo + IonDust +Voice Command <i>•</i> Smart App control</span>
+      <span><b>NEW</b><i>&middot;</i>Helios &amp; HexaGale Automated Laundry Systems </span>
+      <span>Ready to install within <b>7 days</b></span>
+      <span><b>Free</b> on-site measurement across Singapore</span>
+      <span>Island-wide delivery <i>•</i> 
+      DustHalo + IonDust +Voice Command <i>•</i> Smart App control</span>
+    </div>
+  </div>
+
+  <!-- sticky solid bar -->
+  <div class="svh-barwrap" id="svhBar">
+    <header class="svh-bar">
+      <button class="svh-burger" id="svhOpen" aria-label="Open menu" aria-controls="svhDrawer" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      
+      <a href="https://178smartcare.sg/" class="svh-logo" aria-label="Smartvard by 178 Smartcare, home">
+        <img src="https://178smartcare.sg/wp-content/uploads/2024/10/178c-e1729931627667.webp" alt="178 Smartcare Smartvard logo" height="44">
+      </a>
+
+      <div class="svh-spacer"></div>
+
+      <a class="svh-phone" href="tel:+6588183211" aria-label="Call Smartcare">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        8818 3211
+      </a>
+
+      <!-- Cart, TODO: point to https://178smartcare.sg/cart-2 ; wire count to WooCommerce fragments -->
+      <a class="svh-cart" href="https://178smartcare.sg/cart-2" aria-label="View cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="count" id="svhCartCount">0</span>
+      </a>
+
+      <a class="svh-cta" href="https://wa.me/6588183211" target="_blank" rel="noopener" aria-label="Enquire on WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.16c-.24.68-1.41 1.3-1.95 1.34-.5.04-.97.22-3.27-.68-2.76-1.09-4.54-3.88-4.68-4.06-.14-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.01.96-2.29.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.24.57.81 1.96.88 2.1.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.57.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.62.76 1.9.9.27.14.46.2.53.32.07.11.07.66-.17 1.34z"/></svg>
+        <span>Enquire</span>
+      </a>
+      <meta name="facebook-domain-verification" content="h9v2td847kuwcyb6l4nb2s7ekqge6n" />
+    </header>
+  </div>
+
+  <!-- Overlay + Left Drawer -->
+  <div class="svh-overlay" id="svhOverlay"></div>
+  <aside class="svh-drawer" id="svhDrawer" aria-hidden="true" aria-label="Main menu">
+    <div class="svh-drawer-top">
+      <img src="https://178smartcare.sg/wp-content/uploads/2024/10/178c-e1729931627667.webp" alt="178 Smartcare Smartvard logo" height="34">
+      <button class="svh-close" id="svhClose" aria-label="Close menu">&times;</button>
+    </div>
+    
+    <nav class="svh-nav">
+      <a href="https://178smartcare.sg/">Smartvard <span class="arr">Home</span></a>
+      <a href="https://178smartcare.sg/shop">Products <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/product/helios">Helios <span class="tag">NEW</span></a>
+      <a href="https://178smartcare.sg/product/hexagale">HexaGale <span class="tag">NEW</span></a>
+      <a href="https://178smartcare.sg/comparison">Features Comparison <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/warranty-registration">Online Warranty <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/group-buy-deal">Group Buy <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/our-story">Our Story <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/our-technology">Our Technology <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/faqs">FAQs <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/articles">Articles <span class="arr">&rsaquo;</span></a>
+       <a href="https://178smartcare.sg/smartvard-vs-other-brands">Vs Other Brands <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/free-on-site-measurement">Free On-Site Measurement <span class="arr">&rsaquo;</span></a>
+      <a href="https://178smartcare.sg/get-in-touch-with-us">Contact Us <span class="arr">&rsaquo;</span></a>
+    </nav>
+    <div class="svh-drawer-foot">
+      <a class="svh-cta" href="https://wa.me/6588183211" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </div>
+  </aside>
+</div>
+
+<script>
+(function(){
+  var bar=document.getElementById('svhBar');
+  var openBtn=document.getElementById('svhOpen'),closeBtn=document.getElementById('svhClose');
+  var drawer=document.getElementById('svhDrawer'),overlay=document.getElementById('svhOverlay');
+  function open(){drawer.classList.add('open');overlay.classList.add('open');drawer.setAttribute('aria-hidden','false');openBtn.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';}
+  function close(){drawer.classList.remove('open');overlay.classList.remove('open');drawer.setAttribute('aria-hidden','true');openBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+  openBtn.addEventListener('click',open);closeBtn.addEventListener('click',close);overlay.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  drawer.querySelectorAll('.svh-nav a').forEach(function(a){a.addEventListener('click',close);});
+  /* shrink sticky bar on scroll */
+  function onScroll(){if(window.scrollY>20)bar.classList.add('scrolled');else bar.classList.remove('scrolled');}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+
+<script>
+/* ===== 3D LOGO PRELOADER CONTROLLER ===== */
+(function(){
+  var pre=document.getElementById('svhPre'); if(!pre) return;
+  /* Show only once per session: uncomment next 2 lines
+     if(sessionStorage.getItem('svhSeen')){pre.parentNode.removeChild(pre);return;} sessionStorage.setItem('svhSeen','1'); */
+  var MIN=1100, start=Date.now();
+  document.body.style.overflow='hidden';
+  function hide(){var wait=Math.max(0,MIN-(Date.now()-start));setTimeout(function(){pre.classList.add('done');setTimeout(function(){if(pre&&pre.parentNode)pre.parentNode.removeChild(pre);document.body.style.overflow='';},800);},wait);}
+  if(document.readyState==='complete')hide();else window.addEventListener('load',hide);
+  setTimeout(function(){if(pre&&!pre.classList.contains('done'))hide();},2600); /* failsafe */
+})();
+</script>
